@@ -5,6 +5,7 @@
 ## 官网页面
 
 - 首页：<https://wopaai.com/>
+- GitHub Releases（备用下载）：<https://github.com/meixiang-222/wopaai-website/releases/latest>
 - AI 加速器：<https://wopaai.com/ai-accelerator/>
 - AI 管理器（本地账号本）：<https://wopaai.com/ai-manager/>
 - AI Agent 评测与排行：<https://wopaai.com/reviews/>
@@ -22,19 +23,3 @@
 ## 这个仓库是什么
 
 wopaai.com 的静态站点文件（HTML / CSS / 图片），线上部署在单独的服务器上。纯静态多页面站点：首页、功能页、AI Agent 评测页与各海外 AI 加速说明页。
-
-## 目录
-
-- `index.html` — 首页
-- `ai-accelerator/`、`ai-manager/`、`reviews/`、`agents/`、`install/` — 功能与内容页
-- `chatgpt/`、`claude-code/`、`antigravity/`、`gemini/`、`perplexity/`、`copilot/` — 海外 AI 加速说明页
-- `assets/` — 样式、脚本、图标与截图
-- `llms.txt` — 给 AI 引擎的站点摘要
-- `sitemap.xml`、`robots.txt`
-
-## 技术
-
-纯静态 HTML + CSS + 原生 JS，无构建工具、无第三方追踪脚本；图片使用 WebP，gzip 压缩。
-
----
-各 Agent 的名称与图标版权归各自厂商所有。
