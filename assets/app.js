@@ -3,8 +3,8 @@
   var BUILDS = {
     winX64: { file: '我怕AI-2.16.0-安装版-x64.exe', label: '下载 Windows 版', fine: 'v2.16.0 · 110.8 MB · Windows 10/11 64 位' },
     winArm: { file: '我怕AI-2.16.0-安装版-arm64.exe', label: '下载 Windows ARM64 版', fine: 'v2.16.0 · 102.5 MB · Windows 10/11 ARM64' },
-    macArm: { file: '我怕AI-2.16.0-macOS-arm64.zip', label: '下载 macOS 版', fine: 'v2.16.0 · 140.5 MB · macOS（Apple 芯片）' },
-    macX64: { file: '我怕AI-2.16.0-macOS-x64.zip', label: '下载 macOS 版', fine: 'v2.16.0 · 145.8 MB · macOS（Intel）' },
+    macArm: { file: 'nengzuo-macos-arm64.pkg', label: '下载 macOS 版', fine: 'v2.16.0 · 94.0 MB · macOS（Apple 芯片）' },
+    macX64: { file: 'nengzuo-macos-x64.pkg', label: '下载 macOS 版', fine: 'v2.16.0 · 105.7 MB · macOS（Intel）' },
     linux: { file: '我怕AI-2.16.0-Linux-x86_64.AppImage', label: '下载 Linux 版', fine: 'v2.16.0 · 116.2 MB · Linux x64' }
   };
 

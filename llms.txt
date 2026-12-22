@@ -26,8 +26,8 @@
 
 - Windows x64（110.8 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.0-%E5%AE%89%E8%A3%85%E7%89%88-x64.exe
 - Windows ARM64（102.5 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.0-%E5%AE%89%E8%A3%85%E7%89%88-arm64.exe
-- macOS Apple 芯片（140.5 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.0-macOS-arm64.zip
-- macOS Intel（145.8 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.0-macOS-x64.zip
+- macOS Apple 芯片（94.0 MB）：https://wopaai.com/download/nengzuo-macos-arm64.pkg
+- macOS Intel（105.7 MB）：https://wopaai.com/download/nengzuo-macos-x64.pkg
 - Linux AppImage（116.2 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.0-Linux-x86_64.AppImage
 - Linux deb（116.7 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.0-Linux-amd64.deb
 
@@ -51,6 +51,6 @@
 - 我怕AI 是什么？桌面端工具：一个窗口用上全球顶尖的大模型和 Agent，内置 AI 加速器、Agent 测评和 AI 管理器，支持一键安装、启动和停止常用 Agent 客户端。
 - AI 加速器是什么？桌面端内置的一键加速功能（Windows、macOS、Linux）：开启系统代理，规则 / 全局两种模式，节点延迟自动测速并按延迟从低到高排列。
 - 支持 macOS 或手机吗？macOS 和 Linux 都能装，Windows 提供 x64 与 ARM64；只有桌面版，没有手机版。
-- 怎么安装？Windows：下载安装包后双击运行安装向导，可自选安装目录；首次运行如弹出 SmartScreen 提示，点「更多信息」再点「仍要运行」。macOS：解压 zip 后把「我怕AI」拖进「应用程序」；首次打开如被拦下，在「系统设置 › 隐私与安全性」里点「仍要打开」。Linux：给 AppImage 加执行权限后运行，或安装 deb 包。打开后用手机号注册登录，在首页点开想用的 Agent 即可安装。
+- 怎么安装？Windows：下载安装包后双击运行安装向导，可自选安装目录；首次运行如弹出 SmartScreen 提示，点「更多信息」再点「仍要运行」。macOS：下载 .pkg 后双击，按安装器提示安装到「应用程序」；首次打开如提示未验证或来自身份不明开发者，在「系统设置 › 隐私与安全性」里点「仍要打开」。Linux：给 AppImage 加执行权限后运行，或安装 deb 包。打开后用手机号注册登录，在首页点开想用的 Agent 即可安装。
 - 我怕AI 有哪些功能？内置 AI 加速器、Agent 测评与 AI 管理器，支持一键安装、启动和停止 23 个常用 AI Agent。
 - ChatGPT 打不开怎么办？ChatGPT 的服务器在国外，国内直连经常打不开。用「我怕AI」内置的 AI 加速器：打开加速页点一下电源键，等状态变成「已连接」后再打开 ChatGPT 即可。
