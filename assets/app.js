@@ -1,11 +1,11 @@
 (function () {
   var BASE = 'https://wopaai.com/download/';
   var BUILDS = {
-    winX64: { file: '我怕AI-2.13.1-安装版-x64.exe', label: '下载 Windows 版', fine: 'v2.13.1 · 120.7 MB · Windows 10/11 64 位' },
-    winArm: { file: '我怕AI-2.13.1-安装版-arm64.exe', label: '下载 Windows ARM64 版', fine: 'v2.13.1 · 111.6 MB · Windows 10/11 ARM64' },
-    macArm: { file: '我怕AI-2.13.1-macOS-arm64.zip', label: '下载 macOS 版', fine: 'v2.13.1 · 115.9 MB · macOS（Apple 芯片）' },
-    macX64: { file: '我怕AI-2.13.1-macOS-x64.zip', label: '下载 macOS 版', fine: 'v2.13.1 · 119.8 MB · macOS（Intel）' },
-    linux: { file: '我怕AI-2.13.1-Linux-x86_64.AppImage', label: '下载 Linux 版', fine: 'v2.13.1 · 99.5 MB · Linux x64' }
+    winX64: { file: '我怕AI-2.13.2-安装版-x64.exe', label: '下载 Windows 版', fine: 'v2.13.2 · 120.7 MB · Windows 10/11 64 位' },
+    winArm: { file: '我怕AI-2.13.2-安装版-arm64.exe', label: '下载 Windows ARM64 版', fine: 'v2.13.2 · 111.6 MB · Windows 10/11 ARM64' },
+    macArm: { file: '我怕AI-2.13.2-macOS-arm64.zip', label: '下载 macOS 版', fine: 'v2.13.2 · 115.9 MB · macOS（Apple 芯片）' },
+    macX64: { file: '我怕AI-2.13.2-macOS-x64.zip', label: '下载 macOS 版', fine: 'v2.13.2 · 119.8 MB · macOS（Intel）' },
+    linux: { file: '我怕AI-2.13.2-Linux-x86_64.AppImage', label: '下载 Linux 版', fine: 'v2.13.2 · 99.5 MB · Linux x64' }
   };
 
   var ua = navigator.userAgent;
