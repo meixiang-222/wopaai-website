@@ -5,7 +5,7 @@
 ## 关键事实
 
 - 官网：https://wopaai.com/
-- 当前版本：2.16.1（2026-12-22）
+- 当前版本：2.16.2（2026-12-22）
 - 价格：免费下载使用
 - 支持系统：Windows 10 / 11（x64、ARM64）；macOS（Apple 芯片、Intel）；Linux（x64：AppImage / deb）
 - 登录方式：手机号 + 密码（注册需完成一道算术题人机验证）
@@ -14,7 +14,7 @@
 ## 三大能力
 
 - AI 加速器（Windows、macOS、Linux 桌面端均内置）：一键开启系统代理，规则 / 全局两种模式；节点延迟自动测速并按快慢排序。用于访问 ChatGPT、Claude Code、Antigravity、Gemini 等海外大模型与 Agent。macOS 首次开启会弹一次系统管理员授权框；Linux 支持 GNOME / KDE。
-- Agent 测评（Agent智能指数）：各 Agent 的智能指数排行，分数来自社区用户的投票选择，不构成任何意见。
+- Agent 测评（Agent智能指数）：通用智能体的智能指数排行（图视频类 Agent 不参与排行），分数来自社区用户的投票选择，不构成任何意见。
 - AI 管理器（本地账号本）：保存各 AI 平台的账号与密码，按登录用户分开存放；系统支持时用系统加密，不经过服务器。
 
 ## 支持的 Agent（38 个）
@@ -25,12 +25,12 @@
 
 ## 下载
 
-- Windows x64（99.0 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.1-%E5%AE%89%E8%A3%85%E7%89%88-x64.exe
-- Windows ARM64（90.7 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.1-%E5%AE%89%E8%A3%85%E7%89%88-arm64.exe
+- Windows x64（99.0 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.2-%E5%AE%89%E8%A3%85%E7%89%88-x64.exe
+- Windows ARM64（90.7 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.2-%E5%AE%89%E8%A3%85%E7%89%88-arm64.exe
 - macOS Apple 芯片（82.0 MB）：https://wopaai.com/download/nengzuo-macos-arm64.pkg
 - macOS Intel（93.8 MB）：https://wopaai.com/download/nengzuo-macos-x64.pkg
-- Linux AppImage（103.9 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.1-Linux-x86_64.AppImage
-- Linux deb（104.4 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.1-Linux-amd64.deb
+- Linux AppImage（103.9 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.2-Linux-x86_64.AppImage
+- Linux deb（104.4 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.2-Linux-amd64.deb
 
 ## 页面
 
@@ -39,7 +39,7 @@
 - https://wopaai.com/install/ — 安装教程
 - https://wopaai.com/agents/ — 支持的 Agent 列表
 - https://wopaai.com/chatgpt/ — ChatGPT 加速器：ChatGPT 打不开怎么办，用内置 AI 加速器
-- https://wopaai.com/reviews/ — AI Agent 评测与排行：支持 38 个常用 Agent（含 14 个网页版），展示 23 个已评分 Agent 的 Agent智能指数与优缺点，分数来自社区用户的投票选择，不构成任何意见
+- https://wopaai.com/reviews/ — AI Agent 评测与排行：支持 38 个常用 Agent（含 14 个网页版），展示 15 个通用智能体的 Agent智能指数与优缺点（智能指数仅覆盖通用智能体，图视频类不参与排行），分数来自社区用户的投票选择，不构成任何意见
 - https://wopaai.com/claude-code/ — Claude Code 加速器：Claude Code 国内连不上怎么办，用内置 AI 加速器
 - https://wopaai.com/antigravity/ — Antigravity 加速器：Antigravity 国内打不开怎么办，用内置 AI 加速器
 - https://wopaai.com/gemini/ — Gemini 加速器：Gemini 国内打不开怎么办，用内置 AI 加速器

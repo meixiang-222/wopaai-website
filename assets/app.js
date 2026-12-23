@@ -1,11 +1,11 @@
 (function () {
   var BASE = 'https://wopaai.com/download/';
   var BUILDS = {
-    winX64: { file: '我怕AI-2.16.1-安装版-x64.exe', label: '下载 Windows 版', fine: 'v2.16.1 · 99.0 MB · Windows 10/11 64 位' },
-    winArm: { file: '我怕AI-2.16.1-安装版-arm64.exe', label: '下载 Windows ARM64 版', fine: 'v2.16.1 · 90.7 MB · Windows 10/11 ARM64' },
-    macArm: { file: 'nengzuo-macos-arm64.pkg', label: '下载 macOS 版', fine: 'v2.16.1 · 82.0 MB · macOS（Apple 芯片）' },
-    macX64: { file: 'nengzuo-macos-x64.pkg', label: '下载 macOS 版', fine: 'v2.16.1 · 93.8 MB · macOS（Intel）' },
-    linux: { file: '我怕AI-2.16.1-Linux-x86_64.AppImage', label: '下载 Linux 版', fine: 'v2.16.1 · 103.9 MB · Linux x64' }
+    winX64: { file: '我怕AI-2.16.2-安装版-x64.exe', label: '下载 Windows 版', fine: 'v2.16.2 · 99.0 MB · Windows 10/11 64 位' },
+    winArm: { file: '我怕AI-2.16.2-安装版-arm64.exe', label: '下载 Windows ARM64 版', fine: 'v2.16.2 · 90.7 MB · Windows 10/11 ARM64' },
+    macArm: { file: 'nengzuo-macos-arm64.pkg', label: '下载 macOS 版', fine: 'v2.16.2 · 82.0 MB · macOS（Apple 芯片）' },
+    macX64: { file: 'nengzuo-macos-x64.pkg', label: '下载 macOS 版', fine: 'v2.16.2 · 93.8 MB · macOS（Intel）' },
+    linux: { file: '我怕AI-2.16.2-Linux-x86_64.AppImage', label: '下载 Linux 版', fine: 'v2.16.2 · 103.9 MB · Linux x64' }
   };
 
   var ua = navigator.userAgent;
