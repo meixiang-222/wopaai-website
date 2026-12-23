@@ -30,7 +30,7 @@
 <meta name="twitter:image:alt" content="我怕AI · 桌面端：AI 加速器、Agent 测评、AI 管理器，用上全球顶尖大模型">
 <link rel="icon" type="image/png" href="assets/icon.png">
 <link rel="apple-touch-icon" href="assets/icon.png">
-<link rel="preload" as="image" href="assets/app-main.webp?v=2.16.0" fetchpriority="high">
+<link rel="preload" as="image" href="assets/app-main.webp?v=2.16.0-2" fetchpriority="high">
 <link rel="stylesheet" href="assets/style.css?v=2.16.0">
 <script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">
@@ -75,7 +75,7 @@
       "inLanguage": "zh-CN",
       "description": "我怕AI是一款桌面端工具：一个窗口用上全球顶尖的大模型和 Agent。内置 AI 加速器、Agent 测评（Agent智能指数）和 AI 管理器（本地账号本），支持 ChatGPT、Claude Code、Antigravity、Kimi Code、剪映、可灵 AI 等 AI Agent 客户端。",
       "screenshot": [
-        "https://wopaai.com/assets/app-main.webp"
+        "https://wopaai.com/assets/app-main.webp?v=2.16.0-2"
       ],
       "offers": {
         "@type": "Offer",
@@ -97,7 +97,7 @@
           "name": "我怕AI 有哪些功能？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "我怕AI 内置三大功能：AI 加速器（Windows、macOS、Linux 均可一键开启系统代理，规则 / 全局两种模式，节点延迟自动测速）、Agent 测评（Agent智能指数排行）和 AI 管理器（本地账号本，保存各 AI 平台账号与密码，不经过服务器）；还支持一键安装、启动和停止 23 个常用 AI Agent。"
+            "text": "我怕AI 内置三大功能：AI 加速器（Windows、macOS、Linux 均可一键开启系统代理，规则 / 全局两种模式，节点延迟自动测速）、Agent 测评（Agent智能指数排行）和 AI 管理器（本地账号本，保存各 AI 平台账号与密码，不经过服务器）；还支持一键安装、启动和停止 38 个常用 AI Agent（含 14 个网页版）。"
           }
         },
         {
@@ -105,7 +105,7 @@
           "name": "支持哪些 AI？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "支持 ChatGPT、Claude Code、Antigravity、Gemini、Microsoft Copilot、Perplexity、剪映、可灵 AI、Canva 等 23 个常用 Agent，完整列表见页脚「支持的 Agent」。"
+            "text": "支持 ChatGPT、Claude Code、Antigravity、Gemini、Grok Bot、Midjourney、Runway、剪映、可灵 AI 等 38 个常用 Agent（含 14 个网页版），完整列表见页脚「支持的 Agent」。"
           }
         },
         {
@@ -190,7 +190,7 @@
     <figure class="heroShot">
       <div class="shotFrame">
         <span class="shotBar" aria-hidden="true"><i></i><i></i><i></i></span>
-        <img decoding="async" src="assets/app-main.webp?v=2.16.0" width="1600" height="1000" fetchpriority="high" alt="我怕AI桌面端主界面：上方是通用 Agent 卡片列表，中间是 Agent智能指数柱状排行，下方是图视频 Agent 列表">
+        <img decoding="async" src="assets/app-main.webp?v=2.16.0-2" width="1600" height="1000" fetchpriority="high" alt="我怕AI桌面端主界面：上方是通用 Agent 卡片列表（含 Grok Bot），中间是 Agent智能指数柱状排行，下方是图视频 Agent 与网页版 Agent 列表">
       </div>
     </figure>
   </section>
@@ -239,7 +239,7 @@
   <section class="section alt" id="agents">
     <div class="sectionInner">
       <h2 class="sectionTitle reveal">支持的 Agent</h2>
-      <p class="sectionLead reveal">通用智能体与图视频 Agent，装好一个，亮一个。</p>
+      <p class="sectionLead reveal">通用智能体、图视频 Agent 与 14 个网页版 Agent，装好一个，亮一个。</p>
 
       <div class="agentGroup reveal">
         <h3>通用智能体</h3>
@@ -250,6 +250,7 @@
           <li class="agentTile"><img decoding="async" src="assets/agents/zcode.webp" width="56" height="56" loading="lazy" alt="ZCode 图标"><span>ZCode</span></li>
           <li class="agentTile"><img decoding="async" src="assets/agents/minimax-code.webp" width="56" height="56" loading="lazy" alt="MiniMax Code 图标"><span>MiniMax Code</span></li>
           <li class="agentTile"><img decoding="async" src="assets/agents/grok-build.svg" width="56" height="56" loading="lazy" alt="Grok Build 图标"><span>Grok Build</span></li>
+          <li class="agentTile"><img decoding="async" src="assets/agents/grok-bot.webp" width="56" height="56" loading="lazy" alt="Grok Bot 图标"><span>Grok Bot</span></li>
           <li class="agentTile"><img decoding="async" src="assets/agents/kimi-code.webp" width="56" height="56" loading="lazy" alt="Kimi Code 图标"><span>Kimi Code</span></li>
           <li class="agentTile"><img decoding="async" src="assets/agents/vibe.webp" width="56" height="56" loading="lazy" alt="Mistral Vibe 图标"><span>Mistral Vibe</span></li>
           <li class="agentTile"><img decoding="async" src="assets/agents/devin.webp" width="56" height="56" loading="lazy" alt="Devin Desktop 图标"><span>Devin Desktop</span></li>
@@ -276,7 +277,27 @@
         </ul>
       </div>
 
-      <p class="finePrint reveal">更多 Agent 加入中 · <a href="/agents/">查看全部 23 个 Agent</a> · 各 Agent 的名称与图标版权归各自厂商所有。</p>
+      <div class="agentGroup reveal">
+        <h3>网页版 Agent</h3>
+        <ul class="agentGrid">
+          <li class="agentTile"><img decoding="async" src="assets/agents/runway.webp" width="56" height="56" loading="lazy" alt="Runway 图标"><span>Runway</span></li>
+          <li class="agentTile"><img decoding="async" src="assets/agents/krea.webp" width="56" height="56" loading="lazy" alt="Krea 图标"><span>Krea</span></li>
+          <li class="agentTile"><img decoding="async" src="assets/agents/google-flow.webp" width="56" height="56" loading="lazy" alt="Google Flow 图标"><span>Google Flow</span></li>
+          <li class="agentTile"><img decoding="async" src="assets/agents/ltx-studio.webp" width="56" height="56" loading="lazy" alt="LTX Studio 图标"><span>LTX Studio</span></li>
+          <li class="agentTile"><img decoding="async" src="assets/agents/luma.webp" width="56" height="56" loading="lazy" alt="Luma AI 图标"><span>Luma AI</span></li>
+          <li class="agentTile"><img decoding="async" src="assets/agents/pika.webp" width="56" height="56" loading="lazy" alt="Pika 图标"><span>Pika</span></li>
+          <li class="agentTile"><img decoding="async" src="assets/agents/midjourney.webp" width="56" height="56" loading="lazy" alt="Midjourney 图标"><span>Midjourney</span></li>
+          <li class="agentTile"><img decoding="async" src="assets/agents/ideogram.webp" width="56" height="56" loading="lazy" alt="Ideogram 图标"><span>Ideogram</span></li>
+          <li class="agentTile"><img decoding="async" src="assets/agents/recraft.webp" width="56" height="56" loading="lazy" alt="Recraft 图标"><span>Recraft</span></li>
+          <li class="agentTile"><img decoding="async" src="assets/agents/leonardo.webp" width="56" height="56" loading="lazy" alt="Leonardo AI 图标"><span>Leonardo AI</span></li>
+          <li class="agentTile"><img decoding="async" src="assets/agents/higgsfield.webp" width="56" height="56" loading="lazy" alt="Higgsfield 图标"><span>Higgsfield</span></li>
+          <li class="agentTile"><img decoding="async" src="assets/agents/heygen.webp" width="56" height="56" loading="lazy" alt="HeyGen 图标"><span>HeyGen</span></li>
+          <li class="agentTile"><img decoding="async" src="assets/agents/synthesia.webp" width="56" height="56" loading="lazy" alt="Synthesia 图标"><span>Synthesia</span></li>
+          <li class="agentTile"><img decoding="async" src="assets/agents/firefly.webp" width="56" height="56" loading="lazy" alt="Adobe Firefly 图标"><span>Adobe Firefly</span></li>
+        </ul>
+      </div>
+
+      <p class="finePrint reveal">更多 Agent 加入中 · <a href="/agents/">查看全部 38 个 Agent（含 14 个网页版）</a> · 各 Agent 的名称与图标版权归各自厂商所有。</p>
     </div>
   </section>
 
@@ -286,11 +307,11 @@
       <div class="faq reveal">
         <details>
           <summary>我怕AI 有哪些功能？</summary>
-          <p>我怕AI 内置三大功能：AI 加速器（Windows、macOS、Linux 均可一键开启系统代理，规则 / 全局两种模式，节点延迟自动测速）、Agent 测评（Agent智能指数排行）和 AI 管理器（本地账号本，保存各 AI 平台账号与密码，不经过服务器）；还支持一键安装、启动和停止 23 个常用 AI Agent。</p>
+          <p>我怕AI 内置三大功能：AI 加速器（Windows、macOS、Linux 均可一键开启系统代理，规则 / 全局两种模式，节点延迟自动测速）、Agent 测评（Agent智能指数排行）和 AI 管理器（本地账号本，保存各 AI 平台账号与密码，不经过服务器）；还支持一键安装、启动和停止 38 个常用 AI Agent（含 14 个网页版）。</p>
         </details>
         <details>
           <summary>支持哪些 AI？</summary>
-          <p>支持 ChatGPT、Claude Code、Antigravity、Gemini、Microsoft Copilot、Perplexity、剪映、可灵 AI、Canva 等 23 个常用 Agent，完整列表见页脚「支持的 Agent」。</p>
+          <p>支持 ChatGPT、Claude Code、Antigravity、Gemini、Grok Bot、Midjourney、Runway、剪映、可灵 AI 等 38 个常用 Agent（含 14 个网页版），完整列表见页脚「支持的 Agent」。</p>
         </details>
         <details>
           <summary>怎么安装？</summary>
