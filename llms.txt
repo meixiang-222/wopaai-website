@@ -27,8 +27,8 @@
 
 - Windows x64（99.0 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.4-%E5%AE%89%E8%A3%85%E7%89%88-x64.exe
 - Windows ARM64（90.7 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.4-%E5%AE%89%E8%A3%85%E7%89%88-arm64.exe
-- macOS Apple 芯片（82.0 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.4-macOS-arm64.pkg
-- macOS Intel（93.8 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.4-macOS-x64.pkg
+- macOS Apple 芯片（81.0 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.4-macOS-arm64.pkg
+- macOS Intel（95.4 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.4-macOS-x64.pkg
 - Linux AppImage（103.9 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.4-Linux-x86_64.AppImage
 - Linux deb（104.4 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.4-Linux-amd64.deb
 
