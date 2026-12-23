@@ -798,3 +798,66 @@ html.js .reveal.isVisible { opacity: 1; transform: none; }
 
   .heroActions { gap: 16px; }
 }
+
+/* ---------- 安装页：平台下载卡片 ---------- */
+
+.dlCards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 18px 0 6px;
+}
+
+.dlCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 22px 20px 20px;
+  border-radius: 18px;
+  background: var(--paper);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+
+.dlCard img { width: 28px; height: 28px; }
+
+.dlCard h3 { margin: 16px 0 6px; font-size: 21px; font-weight: 600; }
+
+.dlCard p { margin: 0 0 20px; color: var(--ink-2); font-size: 14px; line-height: 1.55; }
+
+.dlBtns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+
+.dlBtn,
+.prose .dlBtn {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 980px;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.18);
+  color: var(--ink);
+  font-size: 14px;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.dlBtn:hover,
+.prose .dlBtn:hover { background: rgba(0, 0, 0, 0.04); }
+
+.dlBtn small { color: var(--ink-3); font-size: 12px; }
+
+.dlCard.isCurrent { box-shadow: inset 0 0 0 1.5px var(--ink); }
+
+.platformBadge {
+  position: absolute;
+  top: 20px;
+  right: 18px;
+  padding: 3px 10px;
+  border-radius: 980px;
+  background: var(--paper-2);
+  color: var(--ink-2);
+  font-size: 12px;
+}
+
+@media (max-width: 900px) {
+  .dlCards { grid-template-columns: minmax(0, 1fr); }
+}
