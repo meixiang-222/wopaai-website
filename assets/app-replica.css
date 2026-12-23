@@ -446,17 +446,41 @@
 .awApp .clientWebMark {flex: none;
   width: 22px;
   height: 22px;
+  margin-right: 9px;
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: #eef1f5;
-  color: #6b7482;}
+  background: #d5d9df;
+  color: #5f6977;
+  box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.16);
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;}
+
+.awApp .clientWebMark:hover {background: #c9ced6;}
+
+.awApp .clientWebMark:focus-visible {outline: 2px solid var(--accent);
+  outline-offset: 2px;}
+
+.awApp .clientWebMark.isOpened {background: linear-gradient(135deg, #129a62, #27c987 55%, #8bf3c4);
+  color: #f4fff9;
+  box-shadow: 0 0 0 1px rgba(34, 181, 115, 0.22), 0 0 8px rgba(34, 181, 115, 0.55);
+  animation: clientWebGlow 2.4s ease-in-out infinite;}
+
+.awApp .clientWebMark.isOpened:hover {background: linear-gradient(135deg, #129a62, #27c987 55%, #8bf3c4);
+  box-shadow: 0 0 0 1px rgba(34, 181, 115, 0.3), 0 0 12px rgba(34, 181, 115, 0.72);}
+
+@keyframes clientWebGlow {
+  50% {
+    filter: brightness(1.1);
+    box-shadow: 0 0 0 1px rgba(34, 181, 115, 0.3), 0 0 12px rgba(34, 181, 115, 0.78);
+  }
+}
 
 .awApp .clientSwitch:focus-visible {outline: 2px solid var(--accent);
   outline-offset: 2px;}
 
 @media (prefers-reduced-motion: reduce) {
-.awApp .clientSwitch, .awApp .clientEnergyFill, .awApp .clientEnergyFill::after, .awApp .clientEnergySpark, .awApp .clientSwitch.isSettled, .awApp .clientSwitch.isSettled .clientEnergyFill {animation: none;}
+.awApp .clientSwitch, .awApp .clientEnergyFill, .awApp .clientEnergyFill::after, .awApp .clientEnergySpark, .awApp .clientSwitch.isSettled, .awApp .clientSwitch.isSettled .clientEnergyFill, .awApp .clientWebMark.isOpened {animation: none;}
 
 .awApp .clientEnergySpark {display: none;}
 }
