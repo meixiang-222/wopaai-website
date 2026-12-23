@@ -161,6 +161,12 @@ code {
   color: transparent;
 }
 
+.heroNameSub {
+  margin-left: 0.14em;
+  font-size: 0.46em;
+  letter-spacing: 0.02em;
+}
+
 .heroSub {
   max-width: 640px;
   margin: 22px auto 0;
