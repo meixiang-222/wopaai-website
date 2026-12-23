@@ -24,12 +24,12 @@
 
 ## 下载
 
-- Windows x64（110.8 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.0-%E5%AE%89%E8%A3%85%E7%89%88-x64.exe
-- Windows ARM64（102.5 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.0-%E5%AE%89%E8%A3%85%E7%89%88-arm64.exe
-- macOS Apple 芯片（94.0 MB）：https://wopaai.com/download/nengzuo-macos-arm64.pkg
-- macOS Intel（105.7 MB）：https://wopaai.com/download/nengzuo-macos-x64.pkg
-- Linux AppImage（116.2 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.0-Linux-x86_64.AppImage
-- Linux deb（116.7 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.0-Linux-amd64.deb
+- Windows x64（99.0 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.0-%E5%AE%89%E8%A3%85%E7%89%88-x64.exe
+- Windows ARM64（90.7 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.0-%E5%AE%89%E8%A3%85%E7%89%88-arm64.exe
+- macOS Apple 芯片（82.0 MB）：https://wopaai.com/download/nengzuo-macos-arm64.pkg
+- macOS Intel（93.8 MB）：https://wopaai.com/download/nengzuo-macos-x64.pkg
+- Linux AppImage（103.9 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.0-Linux-x86_64.AppImage
+- Linux deb（104.4 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.0-Linux-amd64.deb
 
 ## 页面
 
