@@ -627,12 +627,6 @@ code {
 
 .footerLegal img { display: block; border-radius: 4px; }
 
-.footerBeian { margin-top: 10px; }
-
-.footerBeian a { color: inherit; text-decoration: none; }
-
-.footerBeian a:hover { text-decoration: underline; }
-
 /* ---------- 子页 ---------- */
 
 .pageHero {

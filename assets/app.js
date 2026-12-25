@@ -5,7 +5,8 @@
     winArm: { file: '我怕AI-2.16.7-安装版-arm64.exe', label: '下载 Windows ARM64 版', fine: 'v2.16.7 · 91.8 MB · Windows 10/11 ARM64', icon: '/assets/os/windows.svg' },
     macArm: { file: '我怕AI-2.16.7-macOS-arm64.pkg', label: '下载 macOS 版', fine: 'v2.16.7 · 82.0 MB · macOS（Apple 芯片）', icon: '/assets/os/apple.svg' },
     macX64: { file: '我怕AI-2.16.7-macOS-x64.pkg', label: '下载 macOS 版', fine: 'v2.16.7 · 96.5 MB · macOS（Intel）', icon: '/assets/os/apple.svg' },
-    linux: { file: '我怕AI-2.16.7-Linux-x86_64.AppImage', label: '下载 Linux 版', fine: 'v2.16.7 · 105.0 MB · Linux x64', icon: '/assets/os/linux.svg' }
+    linux: { file: '我怕AI-2.16.7-Linux-x86_64.AppImage', label: '下载 Linux 版', fine: 'v2.16.7 · 105.0 MB · Linux x64', icon: '/assets/os/linux.svg' },
+    android: { file: 'android/wopaai-android-1.0.9-release.apk', label: '下载 Android 版', fine: 'v1.0.9 · 60.7 MB · Android 7.0 及以上', icon: '/assets/os/android.svg' }
   };
 
   var ua = navigator.userAgent;
@@ -54,7 +55,23 @@
   var isAndroid = /Android/i.test(ua);
   var isIOS = /iPhone|iPad|iPod/i.test(ua);
 
-  if (/Windows/i.test(ua)) {
+  if (isIOS) {
+    // iOS 暂无安装包：不指向任何桌面安装包，改为引导看本页的下载方式
+    var hasCards = !!document.querySelector('.platformCard');
+    if (btn && hasCards) {
+      btn.removeAttribute('download');
+      btn.href = '#download';
+      var iosLabel = btn.querySelector('.btnLabel');
+      if (iosLabel) iosLabel.textContent = '查看下载方式';
+      else btn.textContent = '查看下载方式';
+      var iosIcon = btn.querySelector('.btnOsIcon');
+      if (iosIcon) iosIcon.hidden = true;
+    }
+    if (note) {
+      note.textContent = 'iOS 版还在准备中：请先在电脑上下载安装桌面版。';
+      note.hidden = false;
+    }
+  } else if (/Windows/i.test(ua)) {
     markCurrent('windows');
     apply(BUILDS.winX64);
     detectArch(function (arch) {
@@ -70,11 +87,9 @@
   } else if (/Linux/i.test(ua) && !isAndroid) {
     markCurrent('linux');
     apply(BUILDS.linux, '检测到 Linux，已选 x64 版。');
-  } else if (isAndroid || isIOS) {
-    if (note) {
-      note.textContent = '检测到你在用手机：我怕AI只有桌面版，请回到电脑上下载安装。';
-      note.hidden = false;
-    }
+  } else if (isAndroid) {
+    markCurrent('android');
+    apply(BUILDS.android, '检测到 Android 手机，已选 Android 版安装包（APK）。');
   }
 
   function fallbackCopy(text, done) {

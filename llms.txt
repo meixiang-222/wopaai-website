@@ -1,13 +1,13 @@
 # 我怕AI
 
-> 我怕AI 是一款桌面端工具（Windows / macOS / Linux）：一个窗口用上全球顶尖的大模型和 Agent。内置 AI 加速器、Agent 测评（Agent智能指数）与 AI 管理器（本地账号本）。
+> 我怕AI 是一款工具：桌面端（Windows / macOS / Linux）与 Android 版。一个窗口用上全球顶尖的大模型和 Agent。内置 AI 加速器、Agent 测评（Agent智能指数）与 AI 管理器（本地账号本）。
 
 ## 关键事实
 
 - 官网：https://wopaai.com/
-- 当前版本：2.16.7（2026-12-22）
+- 当前版本：桌面端 2.16.7（2026-12-22）；Android 版 1.0.9
 - 价格：免费下载使用
-- 支持系统：Windows 10 / 11（x64、ARM64）；macOS（Apple 芯片、Intel）；Linux（x64：AppImage / deb）
+- 支持系统：Windows 10 / 11（x64、ARM64）；macOS（Apple 芯片、Intel）；Linux（x64：AppImage / deb）；Android 7.0 及以上（APK 直装）
 - 登录方式：手机号 + 密码（注册需完成一道算术题人机验证）
 - 首次安装：Windows 可能弹出 SmartScreen 提示，点「更多信息」再点「仍要运行」；macOS 首次打开可能被拦下，在「系统设置 › 隐私与安全性」里点「仍要打开」。
 
@@ -31,6 +31,7 @@
 - macOS Intel（96.5 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.7-macOS-x64.pkg
 - Linux AppImage（105.0 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.7-Linux-x86_64.AppImage
 - Linux deb（105.5 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.7-Linux-amd64.deb
+- Android APK（60.7 MB）：https://wopaai.com/download/android/wopaai-android-1.0.9-release.apk
 
 ## 页面
 
@@ -40,6 +41,8 @@
 - https://wopaai.com/agents/ — 支持的 Agent 列表
 - https://wopaai.com/chatgpt/ — ChatGPT 加速器：ChatGPT 打不开怎么办，用内置 AI 加速器
 - https://wopaai.com/reviews/ — AI Agent 评测与排行：支持 38 个常用 Agent（含 14 个网页版），展示 15 个通用智能体的 Agent智能指数与优缺点（智能指数仅覆盖通用智能体，图视频类不参与排行），分数来自社区用户的投票选择，不构成任何意见
+- https://wopaai.com/ai-agent-ranking/ — 2026 AI Agent 排行（智能指数）：15 个通用智能体的排行与梯队解读、按场景选择建议；图视频类不参与排行，分数来自社区用户的投票选择，不构成任何意见
+- https://wopaai.com/chatgpt-vs-claude-code/ — ChatGPT vs Claude Code 国内怎么选：Agent 智能指数（ChatGPT 56.8、Claude Code 57.2）、定位区别、适合人群与国内使用方法
 - https://wopaai.com/claude-code/ — Claude Code 加速器：Claude Code 国内连不上怎么办，用内置 AI 加速器
 - https://wopaai.com/antigravity/ — Antigravity 加速器：Antigravity 国内打不开怎么办，用内置 AI 加速器
 - https://wopaai.com/gemini/ — Gemini 加速器：Gemini 国内打不开怎么办，用内置 AI 加速器
@@ -51,7 +54,7 @@
 
 - 我怕AI 是什么？桌面端工具：一个窗口用上全球顶尖的大模型和 Agent，内置 AI 加速器、Agent 测评和 AI 管理器，支持一键安装、启动和停止常用 Agent 客户端。
 - AI 加速器是什么？桌面端内置的一键加速功能（Windows、macOS、Linux）：开启系统代理，规则 / 全局两种模式，节点延迟自动测速并按延迟从低到高排列。
-- 支持 macOS 或手机吗？macOS 和 Linux 都能装，Windows 提供 x64 与 ARM64；只有桌面版，没有手机版。
-- 怎么安装？Windows：下载安装包后双击运行安装向导，可自选安装目录；首次运行如弹出 SmartScreen 提示，点「更多信息」再点「仍要运行」。macOS：下载 .pkg 后双击，按安装器提示安装到「应用程序」；首次打开如提示未验证或来自身份不明开发者，在「系统设置 › 隐私与安全性」里点「仍要打开」。Linux：给 AppImage 加执行权限后运行，或安装 deb 包。打开后用手机号注册登录，在首页点开想用的 Agent 即可安装。
+- 支持 macOS 或手机吗？macOS 和 Linux 都能装，Windows 提供 x64 与 ARM64；Android 手机可以装 Android 版（APK 直装，v1.0.9），iOS 版还在准备中。
+- 怎么安装？Windows：下载安装包后双击运行安装向导，可自选安装目录；首次运行如弹出 SmartScreen 提示，点「更多信息」再点「仍要运行」。macOS：下载 .pkg 后双击，按安装器提示安装到「应用程序」；首次打开如提示未验证或来自身份不明开发者，在「系统设置 › 隐私与安全性」里点「仍要打开」。Linux：给 AppImage 加执行权限后运行，或安装 deb 包。Android：手机浏览器打开官网直接下载 APK 安装，首次需允许「安装未知应用」。打开后用手机号注册登录，在首页点开想用的 Agent 即可安装。
 - 我怕AI 有哪些功能？内置 AI 加速器、Agent 测评与 AI 管理器，支持一键安装、启动和停止 38 个常用 AI Agent（含 14 个网页版）。
 - ChatGPT 打不开怎么办？ChatGPT 的服务器不在国内，国内直连经常打不开。用「我怕AI」内置的 AI 加速器：打开加速页点一下电源键，等状态变成「已连接」后再打开 ChatGPT 即可。

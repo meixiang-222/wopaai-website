@@ -4,6 +4,7 @@
     var host = window.location.hostname || '';
     if (!/^https?:$/.test(window.location.protocol)) return;
     if (/^(localhost|127\.|0\.0\.0\.0|\[::1\])/.test(host)) return;
+    if (/(^|;\s*)wopa_no_track=1(;|$)/.test(document.cookie || '')) return;
     window.__wopaTracked = true;
     var api = 'https://api.wopaai.com/api/v1/site/visit';
     var payload = JSON.stringify({
