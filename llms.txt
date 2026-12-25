@@ -5,7 +5,7 @@
 ## 关键事实
 
 - 官网：https://wopaai.com/
-- 当前版本：桌面端 2.16.7（2026-12-22）；Android 版 1.0.9
+- 当前版本：桌面端 2.16.8（2026-12-25）；Android 版 1.0.9
 - 价格：免费下载使用
 - 支持系统：Windows 10 / 11（x64、ARM64）；macOS（Apple 芯片、Intel）；Linux（x64：AppImage / deb）；Android 7.0 及以上（APK 直装）
 - 登录方式：手机号 + 密码（注册需完成一道算术题人机验证）
@@ -25,12 +25,12 @@
 
 ## 下载
 
-- Windows x64（100.1 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.7-%E5%AE%89%E8%A3%85%E7%89%88-x64.exe
-- Windows ARM64（91.8 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.7-%E5%AE%89%E8%A3%85%E7%89%88-arm64.exe
-- macOS Apple 芯片（82.0 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.7-macOS-arm64.pkg
-- macOS Intel（96.5 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.7-macOS-x64.pkg
-- Linux AppImage（105.0 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.7-Linux-x86_64.AppImage
-- Linux deb（105.5 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.7-Linux-amd64.deb
+- Windows x64（100.9 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.8-%E5%AE%89%E8%A3%85%E7%89%88-x64.exe
+- Windows ARM64（92.5 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.8-%E5%AE%89%E8%A3%85%E7%89%88-arm64.exe
+- macOS Apple 芯片（82.5 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.8-macOS-arm64.pkg
+- macOS Intel（97.6 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.8-macOS-x64.pkg
+- Linux AppImage（105.7 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.8-Linux-x86_64.AppImage
+- Linux deb（106.5 MB）：https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.16.8-Linux-amd64.deb
 - Android APK（60.7 MB）：https://wopaai.com/download/android/wopaai-android-1.0.9-release.apk
 
 ## 页面
