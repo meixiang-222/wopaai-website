@@ -9,7 +9,9 @@
 - AI 加速器：<https://wopaai.com/ai-accelerator/>
 - AI 管理器（本地账号本）：<https://wopaai.com/ai-manager/>
 - AI Agent 评测与排行：<https://wopaai.com/reviews/>
-- 支持的 Agent（23 个）：<https://wopaai.com/agents/>
+- 2026 AI Agent 排行（智能指数）：<https://wopaai.com/ai-agent-ranking/>
+- ChatGPT vs Claude Code 国内怎么选：<https://wopaai.com/chatgpt-vs-claude-code/>
+- 支持的 Agent（38 个，含 14 个网页版）：<https://wopaai.com/agents/>
 - 安装教程：<https://wopaai.com/install/>
 - ChatGPT 加速器：<https://wopaai.com/chatgpt/>
 - Claude Code 加速器：<https://wopaai.com/claude-code/>
@@ -22,4 +24,4 @@
 
 ## 这个仓库是什么
 
-wopaai.com 的静态站点文件（HTML / CSS / 图片），线上部署在单独的服务器上。纯静态多页面站点：首页、功能页、AI Agent 评测页与各海外 AI 加速说明页。
+wopaai.com 的静态站点文件（HTML / CSS / 图片），线上部署在单独的服务器上。纯静态多页面站点：首页、功能页、AI Agent 评测与排行页、各国际 AI 的加速说明页与安装教程。
