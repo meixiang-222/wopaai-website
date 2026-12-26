@@ -76,7 +76,15 @@
           "name": "AI 加速器支持哪些系统？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "AI 加速器内置在 Windows、macOS 与 Linux 桌面端里：Windows 10 / 11、macOS、Linux（支持 GNOME / KDE）；macOS 首次开启会弹一次系统管理员授权框。"
+            "text": "AI 加速器内置在 Windows、macOS 与 Linux 桌面端里：Windows 10 / 11、macOS、Linux（支持 GNOME / KDE）；macOS 首次开启会弹一次系统管理员授权框，Windows 版开启全应用加速时会请求一次管理员授权。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Windows 版支持全应用加速吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "支持。从 2.16.9 起，Windows 版除了系统代理模式，还提供全应用加速：不读取系统代理的程序也能一起走加速；开启时系统会请求一次管理员授权。macOS 与 Linux 版仍是系统代理模式。"
           }
         },
         {
@@ -154,6 +162,7 @@
         <li><strong>一键开启 / 关闭</strong>：一个电源键，打开就开启系统代理，关掉就恢复原样。</li>
         <li><strong>规则 / 全局两种模式</strong>：规则模式下国内流量直连、国际流量走加速；全局模式下所有流量都走加速节点。</li>
         <li><strong>节点延迟自动测速</strong>：打开就能看到各节点延迟，按从低到高排列，直接挑最快的。</li>
+        <li><strong>Windows 全应用加速</strong>：Windows 版还能让不读取系统代理的程序一起走加速；开启时会请求一次管理员授权。</li>
         <li><strong>内置在桌面端</strong>：不用再单独安装加速软件，登录「我怕AI」就能用。</li>
       </ul>
       <h2>怎么用</h2>
@@ -171,7 +180,7 @@
         <li><a href="/gemini/">Gemini 打不开？</a>、<a href="/perplexity/">Perplexity 打不开？</a>、<a href="/copilot/">Microsoft Copilot 打不开？</a></li>
       </ul>
       <h2>支持哪些系统</h2>
-      <p>AI 加速器内置在 Windows、macOS 与 Linux 桌面端里：Windows 10 / 11、macOS、Linux（支持 GNOME / KDE）；macOS 首次开启会弹一次系统管理员授权框。</p>
+      <p>AI 加速器内置在 Windows、macOS 与 Linux 桌面端里：Windows 10 / 11、macOS、Linux（支持 GNOME / KDE）；macOS 首次开启会弹一次系统管理员授权框，Windows 版开启全应用加速时会请求一次管理员授权。</p>
       <h2>价格</h2>
       <p>「我怕AI」免费下载使用。</p>
       <div class="btnRow">
@@ -191,7 +200,11 @@
         </details>
         <details>
           <summary>AI 加速器支持哪些系统？</summary>
-          <p>AI 加速器内置在 Windows、macOS 与 Linux 桌面端里：Windows 10 / 11、macOS、Linux（支持 GNOME / KDE）；macOS 首次开启会弹一次系统管理员授权框。</p>
+          <p>AI 加速器内置在 Windows、macOS 与 Linux 桌面端里：Windows 10 / 11、macOS、Linux（支持 GNOME / KDE）；macOS 首次开启会弹一次系统管理员授权框，Windows 版开启全应用加速时会请求一次管理员授权。</p>
+        </details>
+        <details>
+          <summary>Windows 版支持全应用加速吗？</summary>
+          <p>支持。从 2.16.9 起，Windows 版除了系统代理模式，还提供全应用加速：不读取系统代理的程序也能一起走加速；开启时系统会请求一次管理员授权。macOS 与 Linux 版仍是系统代理模式。</p>
         </details>
         <details>
           <summary>怎么开启 AI 加速器？</summary>
