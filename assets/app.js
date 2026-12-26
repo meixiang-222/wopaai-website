@@ -82,7 +82,7 @@
     detectArch(function (arch) {
       if (arch === 'x86') apply(BUILDS.macX64, '检测到 macOS，已选 Intel 版。');
       else if (arch === 'arm') apply(BUILDS.macArm, '检测到 macOS，已选 Apple 芯片版。');
-      else apply(BUILDS.macArm, '检测到 macOS：默认给你 Apple 芯片版，Intel 版在下面的平台列表里。');
+      else apply(BUILDS.macX64, '识别不到你的 Mac 芯片类型：默认给你 Intel 版（Apple 芯片也能自动转译运行），原生 Apple 芯片版在下面的平台列表里。');
     });
   } else if (/Linux/i.test(ua) && !isAndroid) {
     markCurrent('linux');
