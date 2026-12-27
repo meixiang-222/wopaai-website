@@ -48,6 +48,7 @@
 - https://wopaai.com/gemini/ — Gemini 加速器：Gemini 国内打不开怎么办，用内置 AI 加速器
 - https://wopaai.com/perplexity/ — Perplexity 加速器：Perplexity 国内打不开怎么办，用内置 AI 加速器
 - https://wopaai.com/copilot/ — Microsoft Copilot 加速器：Copilot 国内打不开怎么办，用内置 AI 加速器
+- https://wopaai.com/instagram/ — Instagram 国内怎么用：明星为什么都用 Instagram、国内明星的 ins 账号怎么找、Instagram 怎么下载注册、收不到验证码怎么办；手机装 Android 版（APK 直装）打开加速即可使用，电脑用桌面端
 - https://wopaai.com/ai-manager/ — AI 管理器：本地账号本，保存各 AI 平台账号与密码，按登录用户分开存放，系统支持时用系统加密，不经过服务器
 
 ## 常见问题
