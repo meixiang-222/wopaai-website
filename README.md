@@ -19,6 +19,7 @@
 - Gemini 加速器：<https://wopaai.com/gemini/>
 - Perplexity 加速器：<https://wopaai.com/perplexity/>
 - Microsoft Copilot 加速器：<https://wopaai.com/copilot/>
+- Instagram 国内怎么用（明星 ins 账号、下载与注册，Android 版）：<https://wopaai.com/instagram/>
 - llms.txt：<https://wopaai.com/llms.txt>
 - sitemap：<https://wopaai.com/sitemap.xml>
 
