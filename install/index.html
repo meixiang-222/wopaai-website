@@ -24,7 +24,7 @@
 <meta name="twitter:image" content="https://wopaai.com/assets/og.jpg?v=2.19.1">
 <link rel="icon" type="image/png" href="/assets/icon.png">
 <link rel="apple-touch-icon" href="/assets/icon.png">
-<link rel="stylesheet" href="/assets/style.css?v=2.19.1-1">
+<link rel="stylesheet" href="/assets/style.css?v=2.19.1-2">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -108,7 +108,7 @@
       "inLanguage": "zh-CN",
       "description": "我怕AI是一款桌面端工具：一个窗口用上全球顶尖的大模型和 Agent。内置 AI 加速器、Agent 测评（Agent智能指数）和 AI 管理器（本地账号本），支持 ChatGPT、Claude Code、Antigravity、Kimi Code、剪映、可灵 AI 等 AI Agent 客户端。",
       "screenshot": [
-        "https://wopaai.com/assets/app-main.webp?v=2.19.1-1"
+        "https://wopaai.com/assets/app-main.webp?v=2.19.1-2"
       ],
       "offers": {
         "@type": "Offer",
@@ -187,10 +187,10 @@
         <div class="platformCard dlCard" data-os="linux">
           <img decoding="async" src="/assets/os/linux.svg" width="28" height="28" alt="" aria-hidden="true">
           <h3>Linux</h3>
-          <p>只提供 x64，AppImage 或 deb 包。</p>
+          <p>只提供 x64，AppImage 或 deb 包；2.19.2 起支持全应用加速。</p>
           <div class="dlBtns">
-            <a class="dlBtn" href="https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.19.1-Linux-amd64.deb" download><b>deb 包</b><small>102.6 MB</small></a>
-            <a class="dlBtn" href="https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.19.1-Linux-x86_64.AppImage" download><b>AppImage</b><small>101.9 MB</small></a>
+            <a class="dlBtn" href="https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.19.2-Linux-amd64.deb" download><b>deb 包</b><small>102.6 MB</small></a>
+            <a class="dlBtn" href="https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.19.2-Linux-x86_64.AppImage" download><b>AppImage</b><small>101.9 MB</small></a>
           </div>
         </div>
         <div class="platformCard dlCard" data-os="android">
@@ -207,7 +207,7 @@
       <ul>
         <li><strong>Windows</strong>：Windows 10 / 11，x64 或 ARM64；开启全应用加速时会请求一次管理员授权。</li>
         <li><strong>macOS</strong>：macOS 12（Monterey）及以上，Apple 芯片或 Intel；首次开启 AI 加速器会弹一次系统管理员授权框，还可开启全应用加速（首次开启需输入管理员密码）。</li>
-        <li><strong>Linux</strong>：只提供 x64，AppImage 或 deb 包；支持 GNOME / KDE 桌面环境。</li>
+        <li><strong>Linux</strong>：只提供 x64，AppImage 或 deb 包；支持 GNOME / KDE 桌面环境；还可开启全应用加速（首次开启需输入系统管理员密码）。</li>
         <li><strong>Android</strong>：Android 7.0 及以上；直接安装 APK，首次需允许「安装未知应用」。</li>
         <li><strong>网络</strong>：需要联网；下载和使用国际 Agent 时，Windows、macOS 与 Linux 版都内置了 <a href="/ai-accelerator/">AI 加速器</a>，一键开启即可。</li>
       </ul>
@@ -220,7 +220,9 @@
       <p>打开「我怕AI」，用手机号、密码和一道算术题人机验证完成注册，然后用手机号加密码登录。登录后点开想用的 Agent，一键安装即可。</p>
       <h2>首次安装提示</h2>
       <p>首次安装时，Windows 可能弹出 SmartScreen 提示，点「更多信息」再点「仍要运行」；macOS 首次打开如提示未验证或来自身份不明开发者，在「系统设置 › 隐私与安全性」里点「仍要打开」。</p>
-      <h2>本次更新（2.19.1 / Android 1.0.29）</h2>
+      <h2>本次更新（2.19.2 / 2.19.1 / Android 1.0.29）</h2>
+      <p>Linux 版新增「全应用加速」（2.19.2）：Linux 界面现在也显示全应用加速开关，开启时系统会弹出管理员授权框，输入管理员密码后，不读取系统代理的应用也能一起走加速节点；退出或断开时会自动收尾清理。</p>
+      <p>Linux 版 Agent 页补齐（2.19.2）：现在能自动识别已安装的 Agent 客户端，并支持一键启动、切到前台和停止，不再一直显示「未安装」。</p>
       <p>macOS 版新增「全应用加速」：macOS 界面现在也显示全应用加速开关，开启后连接时会弹出系统管理员授权框，输入管理员密码即可让不读取系统代理的应用也一起走加速节点；退出或断开时会自动收尾清理。</p>
       <p>macOS 版修复：顶部标题栏内容与左上角窗口按钮（红黄绿）重叠、错位的问题已修正，标题栏对齐、右侧图标边距恢复正常（Windows 与 Linux 版无变化）。</p>
       <p>邀请好友卡片布局调整（桌面端与 Android）：现金钱包（余额、提现门槛、进度条、还差多少可提现、邀请记录与提现入口）移到前面，「发送至各个群 / 复制发群」放到钱包下方，7 天周卡与现金奖励说明放到最下面，信息更清楚；文案与功能不变。Android 1.0.29 同步这一调整。</p>
@@ -262,7 +264,7 @@
   </div>
 </footer>
 
-<script src="/assets/app.js?v=2.19.1-1" defer></script>
+<script src="/assets/app.js?v=2.19.1-2" defer></script>
 <script src="/assets/track.js?v=1" defer></script>
 </body>
 </html>
