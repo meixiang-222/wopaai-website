@@ -803,7 +803,7 @@ html.js .reveal.isVisible { opacity: 1; transform: none; }
 
 .dlCards {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
   margin: 18px 0 6px;
 }
@@ -822,7 +822,9 @@ html.js .reveal.isVisible { opacity: 1; transform: none; }
 
 .dlCard h3 { margin: 16px 0 6px; font-size: 21px; font-weight: 600; }
 
-.dlCard p { margin: 0 0 20px; color: var(--ink-2); font-size: 14px; line-height: 1.55; }
+.dlCard p { margin: 0 0 14px; color: var(--ink-2); font-size: 14px; line-height: 1.55; }
+
+.dlCard p.dlNote { margin: 0 0 18px; color: var(--ink-3); font-size: 12px; line-height: 1.7; }
 
 .dlBtns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
 

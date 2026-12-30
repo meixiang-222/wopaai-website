@@ -25,7 +25,7 @@
 <meta name="twitter:image" content="https://wopaai.com/assets/og.jpg?v=2.19.4">
 <link rel="icon" type="image/png" href="/assets/icon.png">
 <link rel="apple-touch-icon" href="/assets/icon.png">
-<link rel="stylesheet" href="/assets/style.css?v=2.19.4-2">
+<link rel="stylesheet" href="/assets/style.css?v=2.19.4-3">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -171,16 +171,17 @@
           <img decoding="async" src="/assets/os/apple.svg" width="28" height="28" alt="" aria-hidden="true">
           <h3>macOS</h3>
           <p>macOS 12 及以上，Apple 芯片或 Intel；下载 .pkg 后双击安装。</p>
+          <p class="dlNote">首次打开若提示无法验证开发者：打开「系统设置 → 隐私与安全性 → 仍要打开」；或在终端执行 <code>xattr -dr com.apple.quarantine ~/Downloads/下载的文件名.pkg</code> 后再双击安装。</p>
           <div class="dlBtns">
             <a class="dlBtn" href="https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.19.4-macOS-arm64.pkg" download><b>Apple 芯片</b><small>81.5 MB</small></a>
             <a class="dlBtn" href="https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.19.4-macOS-x64.pkg" download><b>Intel</b><small>95.0 MB</small></a>
           </div>
-          <p class="dlNote">首次打开若提示无法验证开发者：打开「系统设置 → 隐私与安全性 → 仍要打开」；或在终端执行 <code>xattr -dr com.apple.quarantine ~/Downloads/下载的文件名.pkg</code> 后再双击安装。</p>
         </div>
         <div class="platformCard dlCard" data-os="windows">
           <img decoding="async" src="/assets/os/windows.svg" width="28" height="28" alt="" aria-hidden="true">
           <h3>Windows</h3>
           <p>Windows 10 / 11，x64 或 ARM64。</p>
+          <p class="dlNote">首次运行如弹出 SmartScreen 提示：点「更多信息」再点「仍要运行」；开启全应用加速时会请求一次管理员授权。</p>
           <div class="dlBtns">
             <a class="dlBtn" href="https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.19.4-%E5%AE%89%E8%A3%85%E7%89%88-x64.exe" download><b>安装版 x64</b><small>96.3 MB</small></a>
             <a class="dlBtn" href="https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.19.4-%E5%AE%89%E8%A3%85%E7%89%88-arm64.exe" download><b>安装版 ARM64</b><small>87.4 MB</small></a>
@@ -190,6 +191,7 @@
           <img decoding="async" src="/assets/os/linux.svg" width="28" height="28" alt="" aria-hidden="true">
           <h3>Linux</h3>
           <p>只提供 x64，AppImage 或 deb 包；2.19.2 起支持全应用加速。</p>
+          <p class="dlNote">AppImage 下载后先赋予执行权限（右键属性勾选「允许作为程序执行」，或执行 <code>chmod +x</code>）再运行；deb 包双击安装即可。开启全应用加速时需输入系统管理员密码。</p>
           <div class="dlBtns">
             <a class="dlBtn" href="https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.19.4-Linux-amd64.deb" download><b>deb 包</b><small>102.7 MB</small></a>
             <a class="dlBtn" href="https://wopaai.com/download/%E6%88%91%E6%80%95AI-2.19.4-Linux-x86_64.AppImage" download><b>AppImage</b><small>101.9 MB</small></a>
@@ -199,10 +201,10 @@
           <img decoding="async" src="/assets/os/android.svg" width="28" height="28" alt="" aria-hidden="true">
           <h3>Android</h3>
           <p>Android 7.0 及以上手机，下载 APK 后点开安装。</p>
+          <p class="dlNote">首次安装如提示「不允许安装未知应用」，按提示允许浏览器安装应用后，再点开下载的 APK；之后可在应用内检查更新。</p>
           <div class="dlBtns">
             <a class="dlBtn" href="https://wopaai.com/download/android/wopaai-android-1.0.32-release.apk" download><b>Android 版 APK</b><small>27.8 MB</small></a>
           </div>
-          <p class="dlNote">首次安装如提示「不允许安装未知应用」，按提示允许浏览器安装应用后，再点开下载的 APK；之后可在应用内检查更新。</p>
         </div>
       </div>
       <h2>系统要求</h2>
@@ -221,7 +223,7 @@
       <h2>第三步：注册并登录</h2>
       <p>打开「我怕AI」，用手机号、密码和一道算术题人机验证完成注册，然后用手机号加密码登录。登录后点开想用的 Agent，一键安装即可。</p>
       <h2>首次安装提示</h2>
-      <p>首次安装时，Windows 可能弹出 SmartScreen 提示，点「更多信息」再点「仍要运行」；macOS 首次打开如提示未验证或来自身份不明开发者，在「系统设置 › 隐私与安全性」里点「仍要打开」。</p>
+      <p>首次安装时，Windows 可能弹出 SmartScreen 提示，点「更多信息」再点「仍要运行」；macOS 首次打开如提示未验证或来自身份不明开发者，在「系统设置 › 隐私与安全性」里点「仍要打开」；Linux 的 AppImage 需先赋予执行权限再运行；Android 首次安装需按提示允许浏览器「安装未知应用」。</p>
       <h2>本次更新（2.19.4 / Android 1.0.32）</h2>
       <p>Android 1.0.32：续费中心重排，页面顺序改为账号卡 → 邀请好友 → 选择套餐 → 应付金额/支付；账号卡去掉装饰圆并收紧头像、字号与内边距，套餐卡把天数单价与价格放到同一行，应付金额与「月付 · 30 天」合并到同一行，支付按钮与说明间距同步收紧，360×800dp 下整页一屏显示、不截断。</p>
       <p>Android 1.0.32：底部不再显示版本号与「检查更新」文字，只保留底部 Tab 栏；启动自动检查更新与服务端强更策略保持不变。</p>
