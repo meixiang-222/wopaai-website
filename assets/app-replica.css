@@ -31,18 +31,10 @@
 .awViewport { position: relative; container-type: inline-size; overflow: hidden; aspect-ratio: 1360 / 740; background: #f5f6f8; }
 .awViewport > .awApp { position: absolute; top: 0; left: 0; transform-origin: 0 0; transform: scale(var(--awScale, 1)); }
 .awLegacyStage { position: relative; }
-.awFoot { display: flex; align-items: center; gap: 12px; padding: 10px 16px; background: #eef0f3; border-top: 1px solid #e5e7eb; font-size: 12px; color: #5a606a; }
-.awFoot label { flex: none; }
-.awFoot input[type="range"] { flex: 1; min-width: 120px; height: 18px; accent-color: #2f6fed; }
 
 /* 首页首屏间距（沿用） */
 .hero { padding-bottom: clamp(64px, 6vw, 96px); }
 .heroShot { max-width: 1120px; margin-bottom: clamp(36px, 4vw, 56px); padding-bottom: 0; }
-
-@media (max-width: 640px) {
-  .awFoot { flex-wrap: wrap; gap: 6px 10px; }
-  .awFoot input[type="range"] { flex-basis: 100%; }
-}
 
 /* ===== 首页「三大能力」卡片：真实界面 1:1 复刻预览 ===== */
 .featureWide { grid-template-columns: minmax(0, 1fr) minmax(0, 1.06fr); gap: clamp(20px, 2.4vw, 32px); }
@@ -57,7 +49,7 @@
   .featureWide { grid-template-columns: minmax(0, 1fr); }
 }
 
-/* ===== 首页 AI 工具榜交互（首屏复刻 + 页面内嵌可筛选榜单） ===== */
+/* ===== 首页 AI 工具榜交互（页面内嵌可筛选榜单） ===== */
 .awApp [hidden] { display: none !important; }
 .awApp.boardLive {
   width: 100%;
