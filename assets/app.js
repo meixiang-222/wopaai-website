@@ -6,7 +6,7 @@
     macArm: { file: '我怕AI-2.20.0-macOS-arm64.pkg', label: '下载 macOS 版', fine: 'v2.20.0 · 81.3 MB · macOS（Apple 芯片）', icon: '/assets/os/apple.svg' },
     macX64: { file: '我怕AI-2.20.0-macOS-x64.pkg', label: '下载 macOS 版', fine: 'v2.20.0 · 94.8 MB · macOS（Intel）', icon: '/assets/os/apple.svg' },
     linux: { file: '我怕AI-2.20.0-Linux-x86_64.AppImage', label: '下载 Linux 版', fine: 'v2.20.0 · 101.8 MB · Linux x64', icon: '/assets/os/linux.svg' },
-    android: { file: 'android/wopaai-android-1.0.37-release.apk', label: '下载 Android 版', fine: 'v1.0.37 · 27.8 MB · Android 7.0 及以上', icon: '/assets/os/android.svg' }
+    android: { file: 'android/wopaai-android-1.0.38-release.apk', label: '下载 Android 版', fine: 'v1.0.38 · 27.8 MB · Android 7.0 及以上', icon: '/assets/os/android.svg' }
   };
 
   var ua = navigator.userAgent;
