@@ -875,3 +875,17 @@ html.js .reveal.isVisible { opacity: 1; transform: none; }
 .dlNote { margin: 14px 0 0; color: var(--ink-3); font-size: 12px; line-height: 1.7; }
 
 .dlNote code { font-size: 11.5px; }
+
+/* ---------- 首页：AI工具榜分类 ---------- */
+
+.toolCats { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 4px; }
+
+.toolCat { display: inline-flex; align-items: baseline; gap: 6px; padding: 8px 14px; border-radius: 980px; background: var(--paper); box-shadow: inset 0 0 0 1px var(--line); color: var(--ink); font-size: 14px; }
+
+.toolCat b { font-weight: 600; }
+
+.toolCat small { color: var(--ink-3); font-size: 12px; font-variant-numeric: tabular-nums; }
+
+.toolCat.isOn { background: var(--ink); color: #fff; box-shadow: none; }
+
+.toolCat.isOn small { color: rgba(255, 255, 255, 0.72); }

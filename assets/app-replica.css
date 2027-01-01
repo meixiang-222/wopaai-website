@@ -640,3 +640,39 @@
   .awFoot { flex-wrap: wrap; gap: 6px 10px; }
   .awFoot input[type="range"] { flex-basis: 100%; }
 }
+
+/* ===== 2.20.0 AI工具榜（搜索 + 分类 + 工具卡片） ===== */
+.awApp .aiToolsSearch { position: relative; display: flex; align-items: center; width: 100%; max-width: 440px; margin-bottom: 2px; }
+.awApp .aiToolsSearchIcon { position: absolute; left: 11px; width: 15px; height: 15px; fill: none; stroke: var(--fg-muted); stroke-width: 1.6; stroke-linecap: round; pointer-events: none; }
+.awApp .aiToolsSearchInput { width: 100%; height: 34px; padding: 0 92px 0 32px; border: 1px solid var(--edge); border-radius: 10px; background: var(--panel); color: var(--fg); font: inherit; font-size: 12.5px; line-height: 1; outline: none; }
+.awApp .aiToolsSearchInput::placeholder { color: var(--fg-muted); }
+.awApp .aiToolsSearchAll { position: absolute; right: 5px; display: inline-flex; align-items: center; gap: 4px; height: 24px; padding: 0 9px; border: 1px solid var(--edge); border-radius: 999px; background: var(--panel); color: var(--fg-dim); font: inherit; font-size: 11.5px; line-height: 1; white-space: nowrap; }
+.awApp .aiToolsSearchAllCount { color: var(--fg-muted); font-size: 10.5px; font-variant-numeric: tabular-nums; }
+.awApp .aiTools { display: flex; flex-direction: column; margin-top: 2px; }
+.awApp .aiToolsBar { margin: 0 -2px 8px; padding: 4px 2px; }
+.awApp .aiToolsChips { display: flex; flex-wrap: wrap; gap: 6px; }
+.awApp .aiToolChip { display: inline-flex; align-items: center; gap: 5px; height: 30px; padding: 0 11px; border: 1px solid var(--edge); border-radius: 999px; background: var(--panel); color: var(--fg-dim); font: inherit; font-size: 12.5px; line-height: 1; white-space: nowrap; }
+.awApp .aiToolChip[aria-selected='true'] { border-color: var(--fg); background: var(--fg); color: #fff; font-weight: 600; }
+.awApp .aiToolChipCount { color: var(--fg-muted); font-size: 11px; font-weight: 500; font-variant-numeric: tabular-nums; }
+.awApp .aiToolChip[aria-selected='true'] .aiToolChipCount { color: rgba(255, 255, 255, 0.7); }
+.awApp .aiToolGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(248px, 1fr)); gap: 10px; }
+.awApp .aiToolCard { position: relative; display: flex; align-items: center; gap: 10px; width: 100%; min-width: 0; padding: 11px 12px; border: 1px solid var(--edge); border-radius: 12px; background: var(--panel); color: inherit; font: inherit; text-align: left; }
+.awApp .aiToolCard:hover { border-color: #c9ccd3; }
+.awApp .aiToolIcon { flex: none; display: grid; place-items: center; width: 38px; height: 38px; border: 1px solid var(--edge); border-radius: 10px; background: #fff; overflow: hidden; }
+.awApp .aiToolIcon img { display: block; width: 26px; height: 26px; object-fit: contain; }
+.awApp .aiToolMeta { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.awApp .aiToolNameRow { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.awApp .aiToolName { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; font-weight: 600; line-height: 1.35; }
+.awApp .aiToolDesc { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--fg-dim); font-size: 11.5px; line-height: 45%; line-height: 1.45; }
+.awApp .aiToolTags { flex: none; display: flex; flex-direction: column; align-items: center; gap: 3px; }
+.awApp .aiToolTag { flex: none; display: inline-flex; align-items: center; height: 16px; padding: 0 5px; border-radius: 4px; background: #f1f3f6; color: var(--fg-dim); font-size: 10.5px; font-weight: 500; line-height: 1; white-space: nowrap; }
+.awApp .aiToolTags .clientTag { height: 15px; font-size: 10px; letter-spacing: 0.2px; }
+.awApp .aiToolCtl { flex: none; width: 40px; display: grid; place-items: center; }
+.awApp .aiToolCtl .clientWebMark { margin-right: 0; }
+.awApp .aiToolPin { position: absolute; top: 2px; right: 2px; width: 16px; height: 16px; display: grid; place-items: center; border-radius: 5px; color: #98a1ae; opacity: 0; }
+.awApp .aiToolCard:hover .aiToolPin, .awApp .aiToolCard:focus-within .aiToolPin, .awApp .aiToolPin.isPinned { opacity: 1; }
+.awApp .aiToolPin svg { width: 10px; height: 10px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.awApp .aiTools .rankBoard { margin: 18px 0 10px; }
+
+.awApp .page .rankCol { min-width: 42px; }
+.awApp .page .rankChart { gap: 6px; padding: 0 12px 72px; }
