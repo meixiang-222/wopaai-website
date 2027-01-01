@@ -34,7 +34,7 @@
 <link rel="icon" type="image/png" href="assets/icon.png">
 <link rel="apple-touch-icon" href="assets/icon.png">
 <link rel="stylesheet" href="assets/style.css?v=2.20.0-4">
-<link rel="stylesheet" href="assets/app-replica.css?v=5">
+<link rel="stylesheet" href="assets/app-replica.css?v=6">
 <script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">
 {
@@ -155,7 +155,7 @@
     </a>
     <nav class="navLinks" aria-label="主导航">
       <a href="/ai-accelerator/">AI 加速器</a>
-      <a href="/reviews/">Agent 评测</a>
+      <a href="/reviews/">AI 工具榜</a>
       <a href="/ai-manager/">AI 管理器</a>
       <a href="/agents/">支持的 Agent</a>
       <a href="/install/">安装教程</a>
@@ -178,9 +178,9 @@
     <p class="heroFineLight">Windows · macOS · Linux · Android · 免费下载使用 · <a href="/install/">全部版本</a></p>
     <p class="osNote" id="osNote" hidden></p>
     <figure class="heroShot">
-      <div class="awFrame" role="group" aria-label="我怕AI 桌面端 v2.20.0「AI工具榜」真实界面复刻（1360×740 窗口），拖动滑条浏览">
+      <div class="awFrame" role="group" aria-label="我怕AI 桌面端 v2.20.0「AI工具榜」真实界面复刻（1360×740 窗口），可搜索、切换分类、置顶，拖动滑条浏览">
         <div class="awViewport">
-          <div class="awApp">
+          <div class="awApp" data-board="hero" data-cat="ai-agent">
           <header class="titleBar">
             <img class="titleBarLogo" src="assets/icon.png" alt="我怕AI">
             <span class="titleBarSlogan">您对全球AI工具的评测对我们至关重要</span>
@@ -942,7 +942,7 @@
           </div>
           </div>
         </div>
-        <div class="awFoot"><label for="awRange">拖动滑条浏览 AI工具榜界面</label><input type="range" id="awRange" min="0" max="1000" value="0" step="1" aria-label="拖动浏览 AI工具榜界面"></div>
+        <div class="awFoot"><label for="awRange">拖动滑条或滚轮浏览 · 搜索框、分类、卡片和置顶都可点</label><input type="range" id="awRange" min="0" max="1000" value="0" step="1" aria-label="拖动浏览 AI工具榜界面"></div>
       </div>
     </figure>
 
@@ -1307,7 +1307,7 @@
           </div>
             </div>
           </div>
-          <p class="featureMore"><a href="/reviews/">查看 AI 工具榜与评测 →</a></p>
+          <p class="featureMore"><a href="/reviews/">了解 AI 工具榜 →</a></p>
         </article>
 
         <article class="featureItem reveal">
@@ -1470,65 +1470,34 @@
   <section class="section alt" id="agents">
     <div class="sectionInner">
       <h2 class="sectionTitle reveal">AI 工具榜</h2>
-      <p class="sectionLead reveal">「AI工具榜」内置 748 张 AI 工具卡片，支持搜索、分类筛选和置顶：AGENT 69（14 张 Agent 卡 + 55 张工具卡）、写作与办公 269、图像与设计 214、AI视频 130、AI音频 66。下面先看 31 张 Agent 卡：通用智能体 14 个、图视频桌面版 6 个、网页版 11 个。</p>
-      <div class="toolCats reveal" aria-label="AI 工具榜分类">
-        <span class="toolCat isOn"><b>AGENT</b><small>69</small></span>
-        <span class="toolCat"><b>写作办公</b><small>269</small></span>
-        <span class="toolCat"><b>图像设计</b><small>214</small></span>
-        <span class="toolCat"><b>AI视频</b><small>130</small></span>
-        <span class="toolCat"><b>AI音频</b><small>66</small></span>
+      <p class="sectionLead reveal">「AI工具榜」内置 748 张 AI 工具卡片，支持搜索、分类筛选和置顶：AGENT 69（14 张 Agent 卡 + 55 张工具卡）、写作与办公 269、图像与设计 214、AI视频 130、AI音频 66。在下面直接输入关键词搜索、点分类筛选，点卡片打开对应官网或 Agent 详情。</p>
+      <div class="awApp boardLive" data-board="inline" data-cat="all" role="region" aria-label="AI 工具榜：748 张 AI 工具卡片，可搜索与分类筛选">
+        <div class="aiToolsSearch aiToolsSearchTop boardSearch" role="search">
+          <svg class="aiToolsSearchIcon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="m10.6 10.6 3 3"/></svg>
+          <input class="aiToolsSearchInput" type="search" placeholder="搜索工具名称、用途或官网" aria-label="搜索 AI 工具" autocomplete="off" spellcheck="false">
+          <button type="button" class="aiToolsSearchAll" aria-pressed="true">全部<span class="aiToolsSearchAllCount">748</span></button>
+        </div>
+        <div class="aiToolsBar">
+          <div class="aiToolsChips" role="tablist" aria-label="AI工具分类">
+            <button type="button" role="tab" class="aiToolChip" data-cat="ai-agent" aria-selected="false">AGENT<span class="aiToolChipCount">69</span></button>
+            <button type="button" role="tab" class="aiToolChip" data-cat="writing-office" aria-selected="false">写作办公<span class="aiToolChipCount">269</span></button>
+            <button type="button" role="tab" class="aiToolChip" data-cat="image-design" aria-selected="false">图像设计<span class="aiToolChipCount">214</span></button>
+            <button type="button" role="tab" class="aiToolChip" data-cat="ai-video" aria-selected="false">AI视频<span class="aiToolChipCount">130</span></button>
+            <button type="button" role="tab" class="aiToolChip" data-cat="ai-audio" aria-selected="false">AI音频<span class="aiToolChipCount">66</span></button>
+          </div>
+        </div>
+        <div class="boardScroll" id="boardScroll" tabindex="0" role="region" aria-label="AI 工具榜列表">
+          <div class="aiToolGrid" id="boardGrid"></div>
+          <div class="aiToolsEmpty" role="status" hidden>
+            <span class="aiToolsEmptyIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4 4"/></svg></span>
+            <strong>没有找到相关工具</strong>
+            <p>换个关键词试试，或清除筛选查看全部 748 款工具。</p>
+            <button type="button" class="aiToolsEmptyBtn">查看全部工具</button>
+          </div>
+        </div>
       </div>
-
-      <div class="agentGroup reveal">
-        <h3>通用智能体（14）</h3>
-        <ul class="agentGrid agentGrid--7">
-          <li class="agentTile"><img decoding="async" src="assets/agents/codex.webp" width="56" height="56" loading="lazy" alt="ChatGPT 图标"><span>ChatGPT</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/claude.svg" width="56" height="56" loading="lazy" alt="Claude Code 图标"><span>Claude Code</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/antigravity.webp" width="56" height="56" loading="lazy" alt="Antigravity 图标"><span>Antigravity</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/zcode.webp" width="56" height="56" loading="lazy" alt="ZCode 图标"><span>ZCode</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/minimax-code.webp" width="56" height="56" loading="lazy" alt="MiniMax Code 图标"><span>MiniMax Code</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/grok-build.svg" width="56" height="56" loading="lazy" alt="Grok Build 图标"><span>Grok Build</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/grok-bot.webp" width="56" height="56" loading="lazy" alt="Grok Bot 图标"><span>Grok Bot</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/kimi-code.webp" width="56" height="56" loading="lazy" alt="Kimi Code 图标"><span>Kimi Code</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/vibe.webp" width="56" height="56" loading="lazy" alt="Mistral Vibe 图标"><span>Mistral Vibe</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/devin.webp" width="56" height="56" loading="lazy" alt="Devin Desktop 图标"><span>Devin Desktop</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/gemini.webp" width="56" height="56" loading="lazy" alt="Gemini 图标"><span>Gemini</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/copilot.webp" width="56" height="56" loading="lazy" alt="Microsoft Copilot 图标"><span>Microsoft Copilot</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/workbuddy.svg" width="56" height="56" loading="lazy" alt="WorkBuddy 图标"><span>WorkBuddy</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/doubao.webp" width="56" height="56" loading="lazy" alt="豆包工作图标"><span>豆包工作</span></li>
-        </ul>
-      </div>
-
-      <div class="agentGroup reveal">
-        <h3>图视频 Agent · 桌面版（6）</h3>
-        <ul class="agentGrid">
-          <li class="agentTile"><img decoding="async" src="assets/agents/libtv.webp" width="56" height="56" loading="lazy" alt="LibTV 图标"><span>LibTV</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/jimeng.webp" width="56" height="56" loading="lazy" alt="即梦图标"><span>即梦</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/kling.webp" width="56" height="56" loading="lazy" alt="可灵 AI 图标"><span>可灵 AI</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/descript.webp" width="56" height="56" loading="lazy" alt="Descript 图标"><span>Descript</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/canva.webp" width="56" height="56" loading="lazy" alt="Canva 图标"><span>Canva</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/openvids.webp" width="56" height="56" loading="lazy" alt="OpenVids 图标"><span>OpenVids</span></li>
-        </ul>
-      </div>
-
-      <div class="agentGroup reveal">
-        <h3>网页版 Agent（11）</h3>
-        <ul class="agentGrid">
-          <li class="agentTile"><img decoding="async" src="assets/agents/runway.webp" width="56" height="56" loading="lazy" alt="Runway 图标"><span>Runway</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/krea.webp" width="56" height="56" loading="lazy" alt="Krea 图标"><span>Krea</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/google-flow.webp" width="56" height="56" loading="lazy" alt="Google Flow 图标"><span>Google Flow</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/ltx-studio.webp" width="56" height="56" loading="lazy" alt="LTX Studio 图标"><span>LTX Studio</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/luma.webp" width="56" height="56" loading="lazy" alt="Luma AI 图标"><span>Luma AI</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/pika.webp" width="56" height="56" loading="lazy" alt="Pika 图标"><span>Pika</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/midjourney.webp" width="56" height="56" loading="lazy" alt="Midjourney 图标"><span>Midjourney</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/ideogram.webp" width="56" height="56" loading="lazy" alt="Ideogram 图标"><span>Ideogram</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/recraft.webp" width="56" height="56" loading="lazy" alt="Recraft 图标"><span>Recraft</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/higgsfield.webp" width="56" height="56" loading="lazy" alt="Higgsfield 图标"><span>Higgsfield</span></li>
-          <li class="agentTile"><img decoding="async" src="assets/agents/firefly.webp" width="56" height="56" loading="lazy" alt="Adobe Firefly 图标"><span>Adobe Firefly</span></li>
-        </ul>
-      </div>
-
-      <p class="finePrint reveal">AI工具榜共 748 张 AI 工具卡片（AGENT 69 张）· <a href="/agents/">查看支持的 31 张 Agent 卡明细</a> · 各 Agent 的名称与图标版权归各自厂商所有。</p>
+      <noscript><p class="finePrint">开启 JavaScript 后可搜索、筛选全部 748 张 AI 工具卡片。</p></noscript>
+      <p class="finePrint reveal">AI工具榜共 748 张 AI 工具卡片（AGENT 69 张）· <a href="/reviews/">AI 工具榜分类说明</a> · <a href="/agents/">支持的 31 张 Agent 卡明细</a> · <a href="/ai-agent-ranking/">Agent 智能指数排行</a> · 各 Agent 的名称与图标版权归各自厂商所有。</p>
     </div>
   </section>
 
@@ -1574,7 +1543,7 @@
       <a href="/gemini/">Gemini 加速</a>
       <a href="/perplexity/">Perplexity 加速</a>
       <a href="/copilot/">Copilot 加速</a>
-      <a href="/reviews/">AI 评测</a>
+      <a href="/reviews/">AI 工具榜</a>
       <a href="/ai-agent-ranking/">Agent 排行</a>
       <a href="/instagram/">Instagram 国内怎么用</a>
       <a href="/ai-manager/">AI 管理器</a>
@@ -1594,6 +1563,8 @@
   </div>
 </footer>
 
+<script src="assets/board-data.js?v=2.20.0-1"></script>
+<script src="assets/board.js?v=2.20.0-1"></script>
 <script>
 (function () {
   function setScales() {
@@ -1620,68 +1591,8 @@
       scroller.scrollTop = range.value / 1000 * maxScroll();
     });
     window.addEventListener('resize', syncRange);
+    document.addEventListener('boardrender', syncRange);
     syncRange();
-  }
-
-  var PIN_KEY = 'wopaaiReplicaPins';
-  function readPins() {
-    try {
-      var list = JSON.parse(localStorage.getItem(PIN_KEY) || '[]');
-      return Array.isArray(list) ? list : [];
-    } catch (e) { return []; }
-  }
-  function writePins(list) {
-    try { localStorage.setItem(PIN_KEY, JSON.stringify(list)); } catch (e) {}
-  }
-  function applyPins() {
-    var grid = document.getElementById('awGrid');
-    if (!grid) return;
-    var pins = readPins();
-    var cards = [].slice.call(grid.querySelectorAll('.aiToolCard'));
-    cards.forEach(function (card, i) {
-      if (card.getAttribute('data-order') === null) card.setAttribute('data-order', String(i));
-    });
-    cards.sort(function (a, b) {
-      return Number(a.getAttribute('data-order')) - Number(b.getAttribute('data-order'));
-    });
-    var head = [], rest = [];
-    cards.forEach(function (card) {
-      var key = card.getAttribute('data-key');
-      var on = pins.indexOf(key) > -1;
-      var pin = card.querySelector('.aiToolPin');
-      if (pin) {
-        pin.classList.toggle('isPinned', on);
-        pin.setAttribute('aria-pressed', on ? 'true' : 'false');
-        pin.setAttribute('aria-label', (on ? '取消置顶 ' : '置顶 ') + (card.getAttribute('data-name') || ''));
-      }
-      (on ? head : rest).push(card);
-    });
-    head.sort(function (a, b) {
-      return pins.indexOf(a.getAttribute('data-key')) - pins.indexOf(b.getAttribute('data-key'));
-    });
-    var frag = document.createDocumentFragment();
-    head.concat(rest).forEach(function (card) { frag.appendChild(card); });
-    grid.appendChild(frag);
-  }
-  function togglePin(pin) {
-    var card = pin.closest('.aiToolCard');
-    if (!card) return;
-    var key = card.getAttribute('data-key');
-    var pins = readPins();
-    var at = pins.indexOf(key);
-    if (at > -1) pins.splice(at, 1); else pins.unshift(key);
-    writePins(pins);
-    applyPins();
-  }
-  applyPins();
-  var pinButtons = document.querySelectorAll('#awGrid .aiToolPin');
-  for (var j = 0; j < pinButtons.length; j++) {
-    (function (pin) {
-      pin.addEventListener('click', function (event) { event.stopPropagation(); event.preventDefault(); togglePin(pin); });
-      pin.addEventListener('keydown', function (event) {
-        if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); event.stopPropagation(); togglePin(pin); }
-      });
-    })(pinButtons[j]);
   }
 })();
 </script>

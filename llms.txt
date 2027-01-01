@@ -42,9 +42,9 @@
 - https://wopaai.com/ — 首页：三大能力、支持的 Agent、下载、常见问题
 - https://wopaai.com/ai-accelerator/ — AI 加速器
 - https://wopaai.com/install/ — 安装教程
-- https://wopaai.com/agents/ — 支持的 Agent 列表：AI工具榜 748 张卡片（AGENT 69 张：14 张 Agent 卡 + 55 张工具卡）、31 张 Agent 卡（通用 14 + 图视频桌面 6 + 网页 11）
+- https://wopaai.com/agents/ — 支持的 Agent 列表（安装与管理清单）：31 张 Agent 卡（通用智能体 14 + 图视频桌面 6 + 网页 11）；AI工具榜共 748 张卡片（AGENT 69 张：14 张 Agent 卡 + 55 张工具卡）
 - https://wopaai.com/chatgpt/ — ChatGPT 加速器：ChatGPT 打不开怎么办，用内置 AI 加速器
-- https://wopaai.com/reviews/ — AI Agent 评测与排行：AI工具榜 748 张 AI 工具卡片（AGENT 69 张），展示 19 个通用智能体的 Agent智能指数（截至 2027-01-01）与优缺点，另附 17 个图视频 Agent 卡（桌面 6 + 网页 11，不参与排行），分数来自社区用户的投票选择，不构成任何意见
+- https://wopaai.com/reviews/ — AI 工具榜：748 张 AI 工具卡片的分类与搜索说明（AGENT 69、写作与办公 269、图像与设计 214、AI视频 130、AI音频 66），支持按名称、用途或官网搜索、分类筛选和置顶；31 张 Agent 卡见 /agents/，19 个通用智能体的 Agent智能指数排行见 /ai-agent-ranking/
 - https://wopaai.com/ai-agent-ranking/ — 2026 AI Agent 排行（智能指数）：19 个通用智能体的排行与梯队解读、按场景选择建议（截至 2027-01-01）；图视频类不参与排行，分数来自社区用户的投票选择，不构成任何意见
 - https://wopaai.com/chatgpt-vs-claude-code/ — ChatGPT vs Claude Code 国内怎么选：Agent 智能指数（Claude Code 64.7、ChatGPT 63.8）、定位区别、适合人群与国内使用方法
 - https://wopaai.com/claude-code/ — Claude Code 加速器：Claude Code 国内连不上怎么办，用内置 AI 加速器
