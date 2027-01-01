@@ -198,13 +198,6 @@
       writePins(pins);
       applyPinOrder(grid, pins);
     }
-    function openCard(card) {
-      var tool = BY_KEY[card.getAttribute('data-key')];
-      if (!tool) return;
-      if (tool.agent && !tool.web) {
-        window.location.href = '/agents/#agent-' + encodeURIComponent(tool.agentId);
-      }
-    }
     function toggleSwitch(sw) {
       var card = sw.closest('.aiToolCard');
       if (!card) return;
@@ -247,8 +240,6 @@
       if (pin && grid.contains(pin)) { ev.preventDefault(); ev.stopPropagation(); togglePin(pin.closest('.aiToolCard')); return; }
       var sw = t.closest ? t.closest('.clientSwitch') : null;
       if (sw && grid.contains(sw)) { ev.preventDefault(); ev.stopPropagation(); toggleSwitch(sw); return; }
-      var card = t.closest ? t.closest('.aiToolCard') : null;
-      if (card && grid.contains(card)) { ev.preventDefault(); openCard(card); }
     });
     grid.addEventListener('keydown', function (ev) {
       if (ev.key !== 'Enter' && ev.key !== ' ' && ev.key !== 'Spacebar') return;
