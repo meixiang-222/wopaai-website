@@ -40,8 +40,9 @@
 .featureWide { grid-template-columns: minmax(0, 1fr) minmax(0, 1.06fr); gap: clamp(20px, 2.4vw, 32px); }
 .featureWide h3 { font-size: clamp(24px, 2.3vw, 32px); text-wrap: balance; }
 .featureItem:not(.featureWide) { display: flex; flex-direction: column; }
-.featureItem .featShot { margin-top: 22px; }
-.featureItem:not(.featureWide) > .featureMore { margin-top: auto; }
+.featureItem:not(.featureWide) > .featShot { margin-top: auto; }
+.featureItem:not(.featureWide) > p:not(.featureMore) { margin-bottom: 22px; }
+.featureItem:not(.featureWide) > .featureMore { margin-top: 18px; }
 .featShot { position: relative; overflow: hidden; width: 100%; aspect-ratio: 1360 / 740; border-radius: 16px; background: #f5f6f8; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16), 0 24px 60px rgba(0, 0, 0, 0.5); container-type: inline-size; }
 .featShot > .awApp { position: absolute; top: 0; left: 0; transform-origin: 0 0; transform: scale(var(--awScale, 1)); box-shadow: none; }
 .featShot .accModalMask { position: absolute; }
