@@ -92,3 +92,48 @@
   .awApp.boardLive .aiToolGrid { grid-template-columns: minmax(0, 1fr); }
   .awApp.boardLive .boardScroll { max-height: 520px; }
 }
+
+/* ===== 首页首屏：Android 端「加速」页复刻（按 mobile/android 1.0.41 源码 Theme.kt / Root.kt / HomeScreen.kt 手工复刻） ===== */
+.heroShot { display: grid; grid-template-columns: minmax(0, 1fr) 236px; gap: 26px; align-items: end; }
+.heroShot .awFrame { min-width: 0; width: 100%; margin: 0; }
+.phoneShot { position: relative; width: 236px; justify-self: end; }
+.phoneFrame { padding: 7px; border-radius: 32px; background: #0a0a0b; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12), 0 30px 80px rgba(0, 0, 0, 0.55); }
+.phoneScreen { display: flex; flex-direction: column; height: 452px; overflow: hidden; border-radius: 26px; background: #f5f6f8; color: #1b1e23; font-family: system-ui, "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 11px; line-height: 1.35; text-align: left; }
+.phBar { display: flex; align-items: center; gap: 6px; padding: 12px 12px 6px; }
+.phBar img { width: 16px; height: 16px; border-radius: 4px; }
+.phTitle { font-size: 12.5px; font-weight: 700; letter-spacing: 0.2px; }
+.phExit { margin-left: auto; font-size: 8.5px; font-weight: 500; color: #5a606a; white-space: nowrap; }
+.phBody { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 9px; padding: 2px 11px 8px; }
+.phHero { padding-top: 4px; text-align: center; }
+.phPowerWrap { position: relative; display: grid; place-items: center; width: 100px; height: 100px; margin: 0 auto; }
+.phHalo { position: absolute; inset: 0; border-radius: 50%; background: rgba(47, 111, 237, 0.08); border: 1px solid rgba(47, 111, 237, 0.3); }
+.phPower { position: relative; display: grid; place-items: center; width: 78px; height: 78px; border-radius: 50%; background: linear-gradient(135deg, #3b82f6, #2f6fed); box-shadow: 0 10px 22px rgba(47, 111, 237, 0.42); color: #fff; }
+.phPower svg { width: 27px; height: 27px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.phState { margin: 6px 0 2px; font-size: 11px; font-weight: 600; letter-spacing: 0.2px; }
+.phFree { margin: 0; font-size: 9.5px; font-weight: 600; color: #22b573; }
+.phNodes { flex: 1; min-height: 0; display: flex; flex-direction: column; overflow: hidden; border-radius: 12px; background: #fff; }
+.phNodesHead { display: flex; align-items: center; gap: 6px; padding: 8px 8px 4px 11px; }
+.phNodesHead strong { font-size: 10px; font-weight: 600; }
+.phAlive { font-size: 9px; color: #8b919b; }
+.phRefresh { margin-left: auto; padding: 2px 9px; border: 1px solid #e5e7eb; border-radius: 999px; font-size: 9px; color: #5a606a; }
+.phSeg { display: flex; gap: 2px; margin: 0 9px; padding: 2px; border-radius: 8px; background: #f1f3f6; }
+.phSeg span { flex: 1; padding: 4px 0; border-radius: 6px; font-size: 9.5px; text-align: center; color: #5a606a; }
+.phSeg .isOn { background: #fff; color: #1b1e23; font-weight: 600; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.1); }
+.phHint { margin: 5px 11px 6px; font-size: 8.5px; line-height: 1.5; color: #8b919b; }
+.phList { flex: 1; min-height: 0; margin: 0; padding: 0 4px 6px; overflow: hidden; list-style: none; border-top: 1px solid rgba(20, 24, 32, 0.08); }
+.phList li { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 7px 9px; border-radius: 8px; font-size: 10px; }
+.phList li.isSel { background: #ebf2ff; color: #2f6fed; font-weight: 600; }
+.phList em { font-style: normal; font-size: 9.5px; font-weight: 500; font-variant-numeric: tabular-nums; }
+.phList em.ok { color: #22b573; }
+.phList em.fair { color: #b7791f; }
+.phTabs { display: flex; padding: 5px 4px 8px; border-top: 1px solid #e5e7eb; background: #fff; }
+.phTabs span { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 8.5px; color: #8b919b; }
+.phTabs i { display: grid; place-items: center; width: 36px; height: 20px; border-radius: 8px; }
+.phTabs svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.phTabs .isOn { color: #2f6fed; font-weight: 600; }
+.phTabs .isOn i { background: #ebf2ff; }
+@media (max-width: 900px) {
+  .heroShot { grid-template-columns: minmax(0, 1fr); }
+  .phoneShot { justify-self: center; width: 228px; margin-top: 6px; }
+  .phoneScreen { height: 430px; }
+}

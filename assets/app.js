@@ -72,7 +72,7 @@
     }
   } else if (/Windows/i.test(ua)) {
     markCurrent('windows');
-    apply(BUILDS.online, '检测到 Windows，已选在线安装版：约 0.7 MB，运行后自动下载完整程序；完整安装包在下面的平台列表里。');
+    apply(BUILDS.online, '检测到 Windows，已选在线安装版：约 0.7 MB，运行后自动下载完整程序；' + (document.querySelector('.platformCard') ? '完整安装包在下面的平台列表里。' : '完整安装包见「安装教程」。'));
   } else if (/Mac OS X|Macintosh/i.test(ua)) {
     markCurrent('macos');
     detectArch(function (arch) {
