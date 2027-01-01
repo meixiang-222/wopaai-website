@@ -178,7 +178,7 @@
     <p class="heroFineLight">Windows · macOS · Linux · Android · 免费下载使用 · <a href="/install/">全部版本</a></p>
     <p class="osNote" id="osNote" hidden></p>
       <figure class="heroShot">
-    <div class="awFrame" role="group" aria-label="我怕AI 桌面端 v2.21.0「AI加速器」真实界面复刻（1360×740 窗口）：可开关加速、切换规则或全局模式、选择门店；点「AI工具榜」页签查看下方 748 张卡片">
+    <div class="awFrame" role="group" aria-label="我怕AI 桌面端 v2.21.0「AI加速器」真实界面复刻（1360×740 窗口）：可开关加速、切换规则或全局模式、选择门店；点「AI工具榜」页签查看 AI 工具榜分类说明">
       <div class="awViewport">
         <div class="awApp heroAccel">
 
@@ -193,7 +193,7 @@
             <div class="page computerPage accelPage">
               <div class="subNav" role="tablist" aria-label="我怕AI">
                 <button type="button" role="tab" aria-selected="true">AI加速器</button>
-                <button type="button" role="tab" aria-selected="false" data-hero-goto="agents">AI工具榜</button>
+                <button type="button" role="tab" aria-selected="false" data-hero-goto="board">AI工具榜</button>
               </div>
               <section class="accel">
                 <div class="accelHero">
@@ -704,40 +704,6 @@
     </div>
   </section>
 
-  <section class="section alt" id="agents">
-    <div class="sectionInner">
-      <h2 class="sectionTitle reveal">AI 工具榜</h2>
-      <p class="sectionLead reveal">「AI工具榜」内置 748 张 AI 工具卡片，支持搜索、分类筛选和置顶：AGENT 69（14 张 Agent 卡 + 55 张工具卡）、写作与办公 269、图像与设计 214、AI视频 130、AI音频 66。在下面直接输入关键词搜索、点分类筛选，点卡片打开对应官网或 Agent 详情。</p>
-      <div class="awApp boardLive" data-board="inline" data-cat="all" role="region" aria-label="AI 工具榜：748 张 AI 工具卡片，可搜索与分类筛选">
-        <div class="aiToolsSearch aiToolsSearchTop boardSearch" role="search">
-          <svg class="aiToolsSearchIcon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="m10.6 10.6 3 3"/></svg>
-          <input class="aiToolsSearchInput" type="search" placeholder="搜索工具名称、用途或官网" aria-label="搜索 AI 工具" autocomplete="off" spellcheck="false">
-          <button type="button" class="aiToolsSearchAll" aria-pressed="true">全部<span class="aiToolsSearchAllCount">748</span></button>
-        </div>
-        <div class="aiToolsBar">
-          <div class="aiToolsChips" role="tablist" aria-label="AI工具分类">
-            <button type="button" role="tab" class="aiToolChip" data-cat="ai-agent" aria-selected="false">AGENT<span class="aiToolChipCount">69</span></button>
-            <button type="button" role="tab" class="aiToolChip" data-cat="writing-office" aria-selected="false">写作办公<span class="aiToolChipCount">269</span></button>
-            <button type="button" role="tab" class="aiToolChip" data-cat="image-design" aria-selected="false">图像设计<span class="aiToolChipCount">214</span></button>
-            <button type="button" role="tab" class="aiToolChip" data-cat="ai-video" aria-selected="false">AI视频<span class="aiToolChipCount">130</span></button>
-            <button type="button" role="tab" class="aiToolChip" data-cat="ai-audio" aria-selected="false">AI音频<span class="aiToolChipCount">66</span></button>
-          </div>
-        </div>
-        <div class="boardScroll" id="boardScroll" tabindex="0" role="region" aria-label="AI 工具榜列表">
-          <div class="aiToolGrid" id="boardGrid"></div>
-          <div class="aiToolsEmpty" role="status" hidden>
-            <span class="aiToolsEmptyIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4 4"/></svg></span>
-            <strong>没有找到相关工具</strong>
-            <p>换个关键词试试，或清除筛选查看全部 748 款工具。</p>
-            <button type="button" class="aiToolsEmptyBtn">查看全部工具</button>
-          </div>
-        </div>
-      </div>
-      <noscript><p class="finePrint">开启 JavaScript 后可搜索、筛选全部 748 张 AI 工具卡片。</p></noscript>
-      <p class="finePrint reveal">AI工具榜共 748 张 AI 工具卡片（AGENT 69 张）· <a href="/reviews/">AI 工具榜分类说明</a> · <a href="/agents/">支持的 31 张 Agent 卡明细</a> · <a href="/ai-agent-ranking/">Agent 智能指数排行</a> · 各 Agent 的名称与图标版权归各自厂商所有。</p>
-    </div>
-  </section>
-
   <section class="section light" id="faq">
     <div class="sectionInner">
       <h2 class="sectionTitle reveal">常见问题</h2>
@@ -800,8 +766,6 @@
   </div>
 </footer>
 
-<script src="assets/board-data.js?v=2.21.0-1"></script>
-<script src="assets/board.js?v=2.21.0-1"></script>
 <script>
 (function () {
   function setScales() {
@@ -869,12 +833,9 @@
       syncDetail();
     });
   }
-  var tabBoard = hero.querySelector('[data-hero-goto="agents"]');
+  var tabBoard = hero.querySelector('[data-hero-goto="board"]');
   if (tabBoard) tabBoard.addEventListener('click', function () {
-    var target = document.getElementById('agents');
-    if (!target) return;
-    var top = target.getBoundingClientRect().top + window.pageYOffset - 48;
-    window.scrollTo({ top: top, behavior: 'smooth' });
+    window.location.href = '/reviews/';
   });
 })();
 </script>

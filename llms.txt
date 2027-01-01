@@ -47,7 +47,7 @@
 - https://wopaai.com/install/ — 安装教程
 - https://wopaai.com/agents/ — 支持的 Agent：AI 工具榜 748 张 AI 工具卡片里的 31 张 Agent 卡（通用智能体 14 + 图视频桌面 6 + 网页 11），每张卡附厂商、简介、标签与亮点，支持搜索和分组筛选；桌面版可在「我怕AI」里安装、启动和停止，网页版点开即用。
 - https://wopaai.com/chatgpt/ — ChatGPT 加速器：ChatGPT 打不开、一直转圈或登录失败时先按表现排查线路，再用内置 AI 加速器一键开启系统代理（规则 / 全局、节点测速），并在 AI 工具榜 748 张卡片里安装 ChatGPT 桌面版
-- https://wopaai.com/reviews/ — AI 工具榜分类说明：把 748 张 AI 工具卡片按 AGENT 69、写作与办公 269、图像与设计 214、AI视频 130、AI音频 66 拆解，附每类代表工具与搜索、筛选、置顶用法；首页「AI 工具榜」区块可直接交互搜索和筛选；31 张 Agent 卡见 /agents/，19 个通用智能体的 Agent智能指数排行见 /ai-agent-ranking/
+- https://wopaai.com/reviews/ — AI 工具榜分类说明：把 748 张 AI 工具卡片按 AGENT 69、写作与办公 269、图像与设计 214、AI视频 130、AI音频 66 拆解，附每类代表工具与搜索、筛选、置顶用法；31 张 Agent 卡见 /agents/，19 个通用智能体的 Agent智能指数排行见 /ai-agent-ranking/
 - https://wopaai.com/ai-agent-ranking/ — 2027 AI Agent 排行（智能指数）：19 个通用智能体的排行与梯队解读、按场景选择建议（截至 2027-01-01）；图视频类不参与排行，分数来自社区用户的投票选择，不构成任何意见
 - https://wopaai.com/chatgpt-vs-claude-code/ — ChatGPT vs Claude Code 国内怎么选：Agent 智能指数（Claude Code 64.7、ChatGPT 63.8）、定位区别、适合人群与国内使用方法
 - https://wopaai.com/claude-code/ — Claude Code 加速器：终端、IDE 插件或 Claude 桌面端 Code 标签页登录失败、一直转圈怎么办；用内置 AI 加速器，并在 AI 工具榜里安装带图形界面的 Claude Code
