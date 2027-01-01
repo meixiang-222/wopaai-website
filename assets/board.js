@@ -81,7 +81,7 @@
       ctl = '<span class="clientWebMark aiToolWebMark" role="button" tabindex="0" aria-label="打开 ' + esc(tool.name) + ' 网页">' + WEB_ICON + WEB_SPARKS + '</span>';
     }
     return '<button' + attrs + '>' +
-      '<span class="aiToolIcon"><img src="' + esc(tool.icon) + '" alt="" draggable="false" decoding="async"' + (eager ? '' : ' loading="lazy"') + '></span>' +
+      '<span class="aiToolIcon"><img src="' + esc(tool.icon) + '" alt="' + esc(tool.name) + '" draggable="false" decoding="async"' + (eager ? '' : ' loading="lazy"') + '></span>' +
       '<span class="aiToolMeta"><span class="aiToolNameRow"><strong class="aiToolName">' + esc(tool.name) + '</strong></span>' +
       '<span class="aiToolDescRow"><span class="aiToolDesc">' + esc(tool.desc) + '</span></span></span>' +
       '<span class="aiToolTags">' + tag + reg + '</span>' +
