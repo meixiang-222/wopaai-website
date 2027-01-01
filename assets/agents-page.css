@@ -438,3 +438,72 @@
     transition: none;
   }
 }
+
+/* 紧凑卡片：86 张 Agent 卡 */
+.agentCardGridSm {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.agentCardSm {
+  padding: 10px 12px;
+  border-radius: 14px;
+}
+
+.agentCardSm .agentCardHead {
+  gap: 10px;
+}
+
+.agentCardSm .agentCardHead img {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+}
+
+.agentCardSm .agentCardHead h4 {
+  font-size: 14.5px;
+}
+
+.agentCardSm .agentMeta {
+  margin-top: 1px;
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.agentPills {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 3px;
+}
+
+.agentKindTag {
+  padding: 2px 7px;
+  border-radius: 980px;
+  background: rgba(0, 0, 0, 0.05);
+  color: var(--ink-2);
+  font-size: 10.5px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.agentCardSm .agentRegion {
+  padding: 2px 7px;
+  font-size: 10.5px;
+  line-height: 1.4;
+}
+
+@media (max-width: 960px) {
+  .agentCardGridSm {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .agentCardGridSm {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
