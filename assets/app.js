@@ -1,12 +1,12 @@
 (function () {
   var BASE = 'https://wopaai.com/download/';
   var BUILDS = {
-    winX64: { file: '我怕AI-2.20.0-安装版-x64.exe', label: '下载 Windows 版', fine: 'v2.20.0 · 96.1 MB · Windows 10/11 64 位', icon: '/assets/os/windows.svg' },
-    winArm: { file: '我怕AI-2.20.0-安装版-arm64.exe', label: '下载 Windows ARM64 版', fine: 'v2.20.0 · 87.2 MB · Windows 10/11 ARM64', icon: '/assets/os/windows.svg' },
-    macArm: { file: '我怕AI-2.20.0-macOS-arm64.pkg', label: '下载 macOS 版', fine: 'v2.20.0 · 81.3 MB · macOS（Apple 芯片）', icon: '/assets/os/apple.svg' },
-    macX64: { file: '我怕AI-2.20.0-macOS-x64.pkg', label: '下载 macOS 版', fine: 'v2.20.0 · 94.8 MB · macOS（Intel）', icon: '/assets/os/apple.svg' },
-    linux: { file: '我怕AI-2.20.0-Linux-x86_64.AppImage', label: '下载 Linux 版', fine: 'v2.20.0 · 101.8 MB · Linux x64', icon: '/assets/os/linux.svg' },
-    android: { file: 'android/wopaai-android-1.0.40-release.apk', label: '下载 Android 版', fine: 'v1.0.40 · 27.8 MB · Android 7.0 及以上', icon: '/assets/os/android.svg' }
+    winX64: { file: '我怕AI-2.21.0-安装版-x64.exe', label: '下载 Windows 版', fine: 'v2.21.0 · 96.1 MB · Windows 10/11 64 位', icon: '/assets/os/windows.svg' },
+    winArm: { file: '我怕AI-2.21.0-安装版-arm64.exe', label: '下载 Windows ARM64 版', fine: 'v2.21.0 · 87.2 MB · Windows 10/11 ARM64', icon: '/assets/os/windows.svg' },
+    macArm: { file: '我怕AI-2.21.0-macOS-arm64.pkg', label: '下载 macOS 版', fine: 'v2.21.0 · 81.3 MB · macOS（Apple 芯片）', icon: '/assets/os/apple.svg' },
+    macX64: { file: '我怕AI-2.21.0-macOS-x64.pkg', label: '下载 macOS 版', fine: 'v2.21.0 · 94.8 MB · macOS（Intel）', icon: '/assets/os/apple.svg' },
+    linux: { file: '我怕AI-2.21.0-Linux-x86_64.AppImage', label: '下载 Linux 版', fine: 'v2.21.0 · 101.8 MB · Linux x64', icon: '/assets/os/linux.svg' },
+    android: { file: 'android/wopaai-android-1.0.41-release.apk', label: '下载 Android 版', fine: 'v1.0.41 · 27.8 MB · Android 7.0 及以上', icon: '/assets/os/android.svg' }
   };
 
   var ua = navigator.userAgent;
@@ -16,7 +16,7 @@
 
   function apply(build, noteText) {
     if (btn) {
-      btn.href = BASE + build.file;
+      btn.href = BASE + encodeURI(build.file);
       var label = btn.querySelector('.btnLabel');
       var icon = btn.querySelector('.btnOsIcon');
       if (label) label.textContent = build.label;
