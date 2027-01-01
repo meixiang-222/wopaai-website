@@ -1,9 +1,9 @@
 (function () {
   var BASE = 'https://wopaai.com/download/';
   var BUILDS = {
-    online: { file: '我怕AI-2.21.0-在线安装版.exe', label: '下载 Windows 版', fine: 'v2.21.0 · 0.7 MB · Windows 10/11（在线安装版）', icon: '/assets/os/windows.svg' },
-    macArm: { file: '我怕AI-2.21.0-macOS-arm64.pkg', label: '下载 macOS 版', fine: 'v2.21.0 · 81.3 MB · macOS（Apple 芯片）', icon: '/assets/os/apple.svg' },
-    macX64: { file: '我怕AI-2.21.0-macOS-x64.pkg', label: '下载 macOS 版', fine: 'v2.21.0 · 94.8 MB · macOS（Intel）', icon: '/assets/os/apple.svg' },
+    winX64: { file: '我怕AI-2.21.0-安装版-x64.exe', label: '下载 Windows 版', fine: 'v2.21.0 · 96.2 MB · Windows 10/11 64 位', icon: '/assets/os/windows.svg' },
+    winArm: { file: '我怕AI-2.21.0-安装版-arm64.exe', label: '下载 Windows ARM64 版', fine: 'v2.21.0 · 87.3 MB · Windows 10/11 ARM64', icon: '/assets/os/windows.svg' },
+    mac: { file: '我怕AI-2.21.0-macOS-universal.pkg', label: '下载 macOS 版', fine: 'v2.21.0 · 165.8 MB · macOS（Apple 芯片 / Intel 通用）', icon: '/assets/os/apple.svg' },
     linux: { file: '我怕AI-2.21.0-Linux-x86_64.AppImage', label: '下载 Linux 版', fine: 'v2.21.0 · 101.8 MB · Linux x64', icon: '/assets/os/linux.svg' },
     android: { file: 'android/wopaai-android-1.0.41-release.apk', label: '下载 Android 版', fine: 'v1.0.41 · 27.8 MB · Android 7.0 及以上', icon: '/assets/os/android.svg' }
   };
@@ -72,14 +72,13 @@
     }
   } else if (/Windows/i.test(ua)) {
     markCurrent('windows');
-    apply(BUILDS.online, '检测到 Windows，已选在线安装版：约 0.7 MB，运行后自动下载完整程序；' + (document.querySelector('.platformCard') ? '完整安装包在下面的平台列表里。' : '完整安装包见「安装教程」。'));
+    apply(BUILDS.winX64);
+    detectArch(function (arch) {
+      if (arch === 'arm') apply(BUILDS.winArm, '检测到 Windows ARM64，已选 ARM64 原生版。');
+    });
   } else if (/Mac OS X|Macintosh/i.test(ua)) {
     markCurrent('macos');
-    detectArch(function (arch) {
-      if (arch === 'x86') apply(BUILDS.macX64, '检测到 macOS，已选 Intel 版。');
-      else if (arch === 'arm') apply(BUILDS.macArm, '检测到 macOS，已选 Apple 芯片版。');
-      else apply(BUILDS.macX64, '识别不到你的 Mac 芯片类型：默认给你 Intel 版（Apple 芯片也能自动转译运行），原生 Apple 芯片版在下面的平台列表里。');
-    });
+    apply(BUILDS.mac, '检测到 macOS，已选 macOS 版（Apple 芯片 / Intel 通用）。');
   } else if (/Linux/i.test(ua) && !isAndroid) {
     markCurrent('linux');
     apply(BUILDS.linux, '检测到 Linux，已选 x64 版。');
