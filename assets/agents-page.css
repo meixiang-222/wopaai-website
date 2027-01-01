@@ -1,0 +1,440 @@
+/* 支持的 Agent 页（仅在 /agents/ 加载） */
+
+.agentStats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 30px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.agentStats li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 88px;
+}
+
+.agentStats b {
+  color: #f5f5f7;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.agentStats span {
+  margin-top: 4px;
+  color: #86868b;
+  font-size: 12px;
+}
+
+.agentHeroNote {
+  max-width: 640px;
+  margin: 18px auto 0;
+  color: #86868b;
+  font-size: 13px;
+}
+
+.agentSteps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: clamp(28px, 3.4vw, 44px);
+}
+
+.agentStep {
+  padding: 26px 24px 24px;
+  border-radius: 22px;
+  background: var(--paper-2);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+
+.agentStepNum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.agentStep h3 {
+  margin-top: 16px;
+  font-size: 19px;
+  letter-spacing: -0.015em;
+}
+
+.agentStep p {
+  margin-top: 8px;
+  color: var(--ink-2);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.agentStep a {
+  color: var(--blue);
+  text-decoration: none;
+}
+
+.agentStep a:hover {
+  text-decoration: underline;
+}
+
+.agentSearchBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  max-width: 920px;
+  margin: 28px auto 0;
+}
+
+.agentSearchField {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1 1 280px;
+  max-width: 420px;
+  padding: 10px 14px;
+  border-radius: 980px;
+  background: var(--paper);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+
+.agentSearchField svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  fill: none;
+  stroke: var(--ink-3);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+}
+
+.agentSearchInput {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 15px;
+}
+
+.agentSearchInput::placeholder {
+  color: var(--ink-3);
+}
+
+.agentSearchInput:focus-visible,
+.agentChip:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.agentChips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.agentChip {
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 980px;
+  background: rgba(0, 0, 0, 0.05);
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.agentChip:hover {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+.agentChip.isOn {
+  background: var(--ink);
+  color: #ffffff;
+}
+
+.agentEmpty {
+  max-width: 520px;
+  margin: 28px auto 0;
+  padding: 28px 24px;
+  border-radius: 20px;
+  background: var(--paper);
+  box-shadow: inset 0 0 0 1px var(--line);
+  text-align: center;
+}
+
+.agentEmpty strong {
+  display: block;
+  font-size: 17px;
+}
+
+.agentEmpty p {
+  margin: 6px 0 14px;
+  color: var(--ink-2);
+  font-size: 14px;
+}
+
+.agentEmpty .btnGhost {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+}
+
+.agentGroupBlock {
+  max-width: 1040px;
+  margin: 36px auto 0;
+}
+
+.agentGroupBlock[hidden],
+.agentCard[hidden],
+.agentEmpty[hidden] {
+  display: none !important;
+}
+
+.agentGroupTitle {
+  margin: 0 0 14px;
+  font-size: clamp(20px, 2vw, 26px);
+  letter-spacing: -0.02em;
+  text-align: left;
+}
+
+.agentCardGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.agentCard {
+  display: flex;
+  flex-direction: column;
+  padding: 22px 22px 20px;
+  border-radius: 22px;
+  background: var(--paper);
+  box-shadow: 0 0 0 1px var(--line);
+  scroll-margin-top: 84px;
+}
+
+.agentCard:target {
+  box-shadow: 0 0 0 2px var(--ink);
+}
+
+.agentCardHead {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.agentCardHead img {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  border-radius: 12px;
+  object-fit: contain;
+  background: rgba(0, 0, 0, 0.03);
+}
+
+.agentCardHead > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.agentCardHead h4 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.agentMeta {
+  margin: 2px 0 0;
+  color: var(--ink-3);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.agentRegion {
+  flex: none;
+  align-self: flex-start;
+  padding: 3px 9px;
+  border-radius: 980px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.agentRegion.isIntl {
+  background: rgba(0, 113, 227, 0.1);
+  color: var(--blue);
+}
+
+.agentRegion.isCn {
+  background: rgba(23, 201, 195, 0.16);
+  color: var(--teal-deep);
+}
+
+.agentTagline {
+  margin-top: 14px;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.agentSummary {
+  margin-top: 6px;
+  color: var(--ink-2);
+  font-size: 13.5px;
+  line-height: 1.65;
+}
+
+.agentTagList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.agentTagList li {
+  padding: 3px 9px;
+  border-radius: 980px;
+  background: var(--paper-2);
+  color: var(--ink-2);
+  font-size: 11.5px;
+}
+
+.agentHighlights {
+  margin: 12px 0 0;
+  padding: 10px 0 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+
+.agentHighlights li {
+  margin-top: 6px;
+  color: var(--ink-2);
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+
+.agentHighlights li:first-child {
+  margin-top: 0;
+}
+
+.agentHighlights b {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.relGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: clamp(28px, 3.4vw, 44px);
+}
+
+.relCard {
+  display: flex;
+  flex-direction: column;
+  padding: 24px 22px 20px;
+  border-radius: 22px;
+  background: var(--paper);
+  box-shadow: inset 0 0 0 1px var(--line);
+  text-decoration: none;
+  transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
+}
+
+.relCard:hover {
+  transform: translateY(-2px);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.16), var(--shadow-sm);
+}
+
+.relCard.isCurrent {
+  box-shadow: inset 0 0 0 1.5px var(--ink);
+}
+
+.relKicker {
+  color: var(--ink-3);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.relCard h3 {
+  margin-top: 6px;
+  font-size: 20px;
+  letter-spacing: -0.02em;
+}
+
+.relCard p {
+  margin-top: 8px;
+  color: var(--ink-2);
+  font-size: 13.5px;
+  line-height: 1.65;
+}
+
+.relMore {
+  margin-top: auto;
+  padding-top: 14px;
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .agentSteps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .agentCardGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .relGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .agentStats {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    justify-content: center;
+    gap: 14px 34px;
+  }
+
+  .agentStats li {
+    min-width: 72px;
+  }
+
+  .agentStats b {
+    font-size: 22px;
+  }
+
+  .agentCard {
+    padding: 18px 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .agentChip,
+  .relCard {
+    transition: none;
+  }
+}
