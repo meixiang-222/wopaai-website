@@ -439,7 +439,7 @@
   }
 }
 
-/* 紧凑卡片：86 张 Agent 卡 */
+/* 紧凑卡片：68 个通用智能体 */
 .agentCardGridSm {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
