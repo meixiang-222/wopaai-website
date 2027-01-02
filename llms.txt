@@ -11,13 +11,13 @@
 - 登录方式：手机号 + 密码（注册需完成一道算术题人机验证）
 - 客服邮箱：fuwuqi3736@outlook.com（桌面端联系客服面板与 Android 免费时长页底部均可点击复制）
 - 商务合作 / 客服邮箱：fuwuqi3748@outlook.com
-- Agent智能指数（截至 2027-01-02，19 个有分数的通用智能体）：Claude Code 64.7、ChatGPT 63.8、Antigravity 62.5、Muse 57.3、DeepSeek Harness 55.0、Grok Build 54.5、MiniMax Code 53.1、ZCode 52.5、Kimi Code 51.0、千问办公 51.0、阶跃AI 45.0、Mistral Vibe 44.0、Microsoft Copilot 43.6、讯飞星火 43.0、Devin Desktop 42.7、WorkBuddy 15.5、豆包工作 9.7、纳米Work 8.0、百度搭子 1.0；分数来自社区用户的投票选择，不构成任何意见，以桌面端内显示为准
+- Agent智能指数（截至 2027-01-02，20 个通用智能体）：Claude Code 64.7、ChatGPT 63.8、Antigravity 62.5、Muse 57.3、DeepSeek Harness 55.0、Grok Build 54.5、MiniMax Code 53.1、ZCode 52.5、Kimi Code 51.0、千问办公 51.0、Perplexity 46.0、阶跃AI 45.0、Mistral Vibe 44.0、Microsoft Copilot 43.6、讯飞星火 43.0、Devin Desktop 42.7、WorkBuddy 15.5、豆包工作 9.7、纳米Work 8.0、百度搭子 1.0；分数来自社区用户的投票选择，不构成任何意见，以桌面端内显示为准
 - 首次安装：Windows 可能弹出 SmartScreen 提示，点「更多信息」再点「仍要运行」；macOS 首次打开可能被拦下，在「系统设置 › 隐私与安全性」里点「仍要打开」。
 
 ## 三大能力
 
 - AI 加速器（Windows、macOS、Linux 桌面端均内置）：一键开启系统代理，规则 / 全局两种模式；节点延迟自动测速并按快慢排序。2.19.0 起加速页二维码可直接下载移动版，节点自动切换仅作临时兜底，不会覆盖你手动选择的门店（原门店恢复后自动切回）。2.19.4 起加速页右上角新增「每日签到」按钮，每天签到可领一张 30 分钟奖励卡。用于访问 ChatGPT、Claude Code、Antigravity、Gemini 等国际大模型与 Agent。macOS 首次开启会弹一次系统管理员授权框；Windows 版从 2.16.9 起、macOS 版从 2.19.1 起、Linux 版从 2.19.2 起提供全应用加速（不读取系统代理的程序也能一起走加速，开启时需管理员授权，macOS 与 Linux 首次开启需输入管理员密码）；Linux 支持 GNOME / KDE。Linux 2.19.2 起 Agent 页支持客户端检测与启动、切前台、停止。
-- Agent 智能指数（Agent 排行榜）：通用智能体的智能指数排行（19 个有分数的通用智能体，截至 2027-01-02；图视频类 Agent 不参与排行），分数来自社区用户的投票选择，不构成任何意见。
+- Agent 智能指数（Agent 排行榜）：通用智能体的智能指数排行（20 个通用智能体，截至 2027-01-02；图视频类 Agent 不参与排行），分数来自社区用户的投票选择，不构成任何意见。
 - 投分：想给通用智能体投分（打分），下载「我怕AI」应用，在「AI工具库」点开对应通用智能体，写评论并打分（0–100 分，百分制）。
 - AI 管理器（本地账号本）：保存各 AI 平台的账号与密码，按登录用户分开存放；系统支持时用系统加密，不经过服务器。
 
@@ -42,8 +42,8 @@
 - https://wopaai.com/ai-accelerator/ — AI 加速器
 - https://wopaai.com/install/ — 安装教程
 - https://wopaai.com/chatgpt/ — ChatGPT 加速器：ChatGPT 打不开、一直转圈或登录失败时先按表现排查线路，再用内置 AI 加速器一键开启系统代理（规则 / 全局、节点测速），并在 AI 工具库 736 张卡片里安装 ChatGPT 桌面版
-- https://wopaai.com/reviews/ — AI 工具库：736 张 AI 工具卡片完整榜单（AGENT 68、写作与办公 265、图像与设计 211、AI视频 128、AI音频 64），页面内可直接搜索、分类筛选和置顶（只做展示，不含第三方外链）；68 个通用智能体名单和 19 个有分数的通用智能体 Agent智能指数排行都在 /ai-agent-ranking/
-- https://wopaai.com/ai-agent-ranking/ — Agent 排行榜（2027 AI Agent 排行与智能指数）：19 个有分数的通用智能体排行、梯队解读与按场景选择建议，页内一并列出 68 个通用智能体完整名单（其余 49 个标注「暂无评分」，截至 2027-01-02）；图视频类不参与排行，分数来自社区用户的投票选择，不构成任何意见
+- https://wopaai.com/reviews/ — AI 工具库：736 张 AI 工具卡片完整榜单（AGENT 68、写作与办公 265、图像与设计 211、AI视频 128、AI音频 64），页面内可直接搜索、分类筛选和置顶（只做展示，不含第三方外链）；68 个通用智能体名单和 20 个通用智能体的 Agent智能指数排行都在 /ai-agent-ranking/
+- https://wopaai.com/ai-agent-ranking/ — Agent 排行榜（2027 AI Agent 排行与智能指数）：20 个通用智能体的排行与梯队解读、按场景选择建议（截至 2027-01-02），页内另有完整名单：20 个有分数的通用智能体 + 49 个标注「暂无评分」的通用智能体（共 69 个）；图视频类不参与排行，分数来自社区用户的投票选择，不构成任何意见
 - https://wopaai.com/chatgpt-vs-claude-code/ — ChatGPT vs Claude Code 国内怎么选：Agent 智能指数（Claude Code 64.7、ChatGPT 63.8）、定位区别、适合人群与国内使用方法
 - https://wopaai.com/claude-code/ — Claude Code 加速器：终端、IDE 插件或 Claude 桌面端 Code 标签页登录失败、一直转圈怎么办；用内置 AI 加速器，并在 AI 工具库里安装带图形界面的 Claude Code
 - https://wopaai.com/antigravity/ — Antigravity 加速器：Google 的 AI 编程 IDE，Google 账号登录与模型请求都不在国内；用内置 AI 加速器，并在 AI 工具库里安装 Antigravity、了解多智能体工作流
