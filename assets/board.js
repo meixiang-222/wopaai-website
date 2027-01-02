@@ -1,4 +1,4 @@
-/* AI 工具榜（官网展示版；数据来自 assets/board-data.js，与桌面端 2.21.0 同源）：只做搜索、分类筛选与置顶，不含任何第三方外链或跳转 */
+/* AI 工具库（官网展示版；数据来自 assets/board-data.js，与桌面端 2.22.0 同源）：只做搜索、分类筛选与置顶，不含任何第三方外链或跳转 */
 (function () {
   'use strict';
   var DATA = window.WOPAAI_BOARD;
