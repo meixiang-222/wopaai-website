@@ -1,11 +1,11 @@
 (function () {
   var BASE = 'https://wopaai.com/download/';
   var BUILDS = {
-    winX64: { file: '我怕AI-2.24.0-安装版-x64.exe', label: '下载 Windows 版', fine: 'v2.24.0 · 96.2 MB · Windows 10/11 64 位', icon: '/assets/os/windows.svg' },
-    winArm: { file: '我怕AI-2.24.0-安装版-arm64.exe', label: '下载 Windows ARM64 版', fine: 'v2.24.0 · 87.3 MB · Windows 10/11 ARM64', icon: '/assets/os/windows.svg' },
-    mac: { file: '我怕AI-2.24.0-macOS-universal.pkg', label: '下载 macOS 版', fine: 'v2.24.0 · 164.0 MB · macOS（Apple 芯片 / Intel 通用）', icon: '/assets/os/apple.svg' },
-    linux: { file: '我怕AI-2.24.0-Linux-x86_64.AppImage', label: '下载 Linux 版', fine: 'v2.24.0 · 99.9 MB · Linux x64', icon: '/assets/os/linux.svg' },
-    android: { file: 'android/wopaai-android-1.0.43-release.apk', label: '下载 Android 版', fine: 'v1.0.43 · 27.4 MB · Android 7.0 及以上', icon: '/assets/os/android.svg' }
+    winX64: { file: '我怕AI-2.24.1-安装版-x64.exe', label: '下载 Windows 版', fine: 'v2.24.1 · 96.2 MB · Windows 10/11 64 位', icon: '/assets/os/windows.svg' },
+    winArm: { file: '我怕AI-2.24.1-安装版-arm64.exe', label: '下载 Windows ARM64 版', fine: 'v2.24.1 · 87.3 MB · Windows 10/11 ARM64', icon: '/assets/os/windows.svg' },
+    mac: { file: '我怕AI-2.24.1-macOS-universal.pkg', label: '下载 macOS 版', fine: 'v2.24.1 · 164.0 MB · macOS（Apple 芯片 / Intel 通用）', icon: '/assets/os/apple.svg' },
+    linux: { file: '我怕AI-2.24.1-Linux-x86_64.AppImage', label: '下载 Linux 版', fine: 'v2.24.1 · 99.9 MB · Linux x64', icon: '/assets/os/linux.svg' },
+    android: { file: 'android/wopaai-android-1.0.44-release.apk', label: '下载 Android 版', fine: 'v1.0.44 · 27.4 MB · Android 7.0 及以上', icon: '/assets/os/android.svg' }
   };
 
   var ua = navigator.userAgent;
